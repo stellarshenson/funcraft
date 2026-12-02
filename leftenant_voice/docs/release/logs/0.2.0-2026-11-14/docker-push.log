@@ -1,0 +1,93 @@
+docker tag registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:0.2.0 registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:latest
+
+WARNING! Your credentials are stored unencrypted in '/tmp/tmp.szA1CqY2zr/config.json'.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/go/credential-store/
+
+Login Succeeded
+The push refers to repository [registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts]
+398182656c47: Waiting
+a102f36d092c: Waiting
+05ec76e31584: Waiting
+5a7813e071bf: Waiting
+a102f36d092c: Waiting
+05ec76e31584: Waiting
+5a7813e071bf: Waiting
+398182656c47: Waiting
+398182656c47: Waiting
+a102f36d092c: Waiting
+05ec76e31584: Waiting
+5a7813e071bf: Waiting
+4a2c95acca5b: Waiting
+b27357241305: Waiting
+05ec76e31584: Layer already exists
+73389fbd088f: Layer already exists
+7209097bfb98: Layer already exists
+813acc659bb7: Waiting
+c95fff9bed2f: Waiting
+398182656c47: Layer already exists
+a102f36d092c: Layer already exists
+5a7813e071bf: Layer already exists
+cbb9175a9bc5: Layer already exists
+3d6ab8c799cd: Layer already exists
+545a3ada5b6b: Layer already exists
+4a2c95acca5b: Layer already exists
+b27357241305: Layer already exists
+6f0706e01507: Layer already exists
+33d701c446fd: Waiting
+b2fd50463777: Waiting
+813acc659bb7: Layer already exists
+c95fff9bed2f: Layer already exists
+db9190313de8: Waiting
+84fa45ffa544: Waiting
+df72a302a776: Waiting
+33d701c446fd: Pushed
+b2fd50463777: Pushed
+84fa45ffa544: Pushed
+ad29de94348b: Waiting
+06146798af6e: Waiting
+391a3e985356: Pushed
+ad29de94348b: Pushed
+06146798af6e: Pushed
+df72a302a776: Pushed
+db9190313de8: Pushed
+0.2.0: digest: sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557 size: 5177
+The push refers to repository [registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts]
+398182656c47: Waiting
+a102f36d092c: Waiting
+5a7813e071bf: Waiting
+05ec76e31584: Waiting
+05ec76e31584: Waiting
+398182656c47: Waiting
+a102f36d092c: Waiting
+5a7813e071bf: Waiting
+398182656c47: Layer already exists
+5a7813e071bf: Layer already exists
+33d701c446fd: Waiting
+05ec76e31584: Layer already exists
+cbb9175a9bc5: Layer already exists
+545a3ada5b6b: Layer already exists
+4a2c95acca5b: Layer already exists
+c95fff9bed2f: Waiting
+a102f36d092c: Layer already exists
+7209097bfb98: Layer already exists
+b27357241305: Layer already exists
+813acc659bb7: Waiting
+73389fbd088f: Layer already exists
+3d6ab8c799cd: Layer already exists
+6f0706e01507: Waiting
+db9190313de8: Waiting
+c95fff9bed2f: Layer already exists
+84fa45ffa544: Layer already exists
+ad29de94348b: Layer already exists
+813acc659bb7: Layer already exists
+6f0706e01507: Layer already exists
+db9190313de8: Layer already exists
+391a3e985356: Layer already exists
+33d701c446fd: Layer already exists
+b2fd50463777: Layer already exists
+df72a302a776: Layer already exists
+06146798af6e: Layer already exists
+latest: digest: sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557 size: 5177
+Removing login credentials for registry.nas.stellars-tech.eu:8443
+EXIT=0

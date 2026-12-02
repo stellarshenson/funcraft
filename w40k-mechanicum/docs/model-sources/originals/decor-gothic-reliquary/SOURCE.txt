@@ -1,0 +1,9 @@
+Title: Gothic monstrance/reliquary
+Page URL: https://www.printables.com/model/1358835-gothic-monstrancereliquary
+Author: AveSavaria (Printables user)
+Licence: Creative Commons - Public Domain (as labelled on Printables; the Printables API abbreviation is CC0)
+Licence link: https://creativecommons.org/publicdomain/zero/1.0/
+Date downloaded: 2026-09-30
+Downloaded files: "gothic-reliquary.stl" (21,485,584 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: None required (CC0). Courtesy credit: "Gothic monstrance/reliquary" by AveSavaria on Printables.
+Notes: Not GW. Tall gothic monstrance with spires, a round lunette and small saint statues on a foot; 775 mm tall at 100 %. As downloaded it lies on its side with the long axis along +Y (spire toward +Y); rotate it upright. 429,704 triangles. Only the assembled "Gothic reliquary.stl" was downloaded, not the individual print parts. Untextured STL.

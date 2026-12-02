@@ -1,0 +1,30 @@
+make -f s2pro.mk test-functional
+make[1]: Entering directory '/home/lab/workspace/private/funcraft/leftenant_voice'
+PYTHONPATH=service:src/fish:src tmp/workflows/gpu-queue.sh 20000 .venv-fish/bin/python -m pytest \
+  tests/functional/test_native.py tests/functional/test_container.py tests/functional/test_leftover.py -q -x
+02:38:59 gpu-queue: need 20000 MiB for .venv-fish/bin/python -m pytest tests/functional/test_native.py tests/functional/test_container.py tests/functional/test_leftover.py -q -x
+02:39:00 gpu-queue: GPU 0, start .venv-fish/bin/python -m pytest tests/functional/test_native.py tests/functional/test_container.py tests/functional/test_leftover.py -q -x
+[31mF[0m
+================================================================= FAILURES =================================================================
+[31m[1m__________________________________________________________ test_health_and_voices __________________________________________________________[0m
+
+service = 'http://127.0.0.1:50283'
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_health_and_voices[39;49;00m(service):[90m[39;49;00m
+    [90m    [39;49;00m[33m"""GET /health reports the loaded engine; GET /voices lists grimaldus under s2pro."""[39;49;00m[90m[39;49;00m
+        health = support.get_json([33mf[39;49;00m[33m"[39;49;00m[33m{[39;49;00mservice[33m}[39;49;00m[33m/health[39;49;00m[33m"[39;49;00m)[90m[39;49;00m
+>       [94massert[39;49;00m health[[33m"[39;49;00m[33mstatus[39;49;00m[33m"[39;49;00m] == [33m"[39;49;00m[33mdegraded[39;49;00m[33m"[39;49;00m  [90m# deliberately wrong for the can-fail run[39;49;00m[90m[39;49;00m
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[90m[39;49;00m
+[1m[31mE       AssertionError: assert 'ok' == 'degraded'[0m
+[1m[31mE         [0m
+[1m[31mE         [0m[91m- degraded[39;49;00m[90m[39;49;00m[0m
+[1m[31mE         [92m+ ok[39;49;00m[90m[39;49;00m[0m
+
+[1m[31mtests/functional/test_native.py[0m:63: AssertionError
+[36m[1m========================================================= short test summary info ==========================================================[0m
+[31mFAILED[0m tests/functional/test_native.py::[1mtest_health_and_voices[0m - AssertionError: assert 'ok' == 'degraded'
+[31m!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!![0m
+[31m[31m[1m1 failed[0m[31m in 49.12s[0m[0m
+make[1]: *** [s2pro.mk:54: test-functional] Error 1
+make[1]: Leaving directory '/home/lab/workspace/private/funcraft/leftenant_voice'
+make: *** [Makefile:78: test-functional] Error 2

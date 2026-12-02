@@ -1,0 +1,9 @@
+Title: Baptismal Angel kneeling
+Page URL: https://www.thingiverse.com/thing:2433104
+Author: GeoffreyMarchal (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "angelyy_Cut_2_repaired.stl" (19,138,884 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Baptismal Angel kneeling" by GeoffreyMarchal (https://www.thingiverse.com/thing:2433104), licensed under CC BY 4.0
+Notes: Photogrammetry scan of Bertel Thorvaldsen's marble Baptismal Angel (1827-1828, Church of Our Lady, Copenhagen); not GW. Pose: kneeling on one knee, both hands holding a shell basin in front of the body, head level, large folded wings; rectangular plinth (about 4 % of the height). Faces +Y as downloaded. Not a praying-hands pose. 382,776 triangles. Untextured STL.

@@ -1,0 +1,9 @@
+Title: Gothic Building Components
+Page URL: https://www.thingiverse.com/thing:6011872
+Author: Petal3D (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Gothic Building Components - 6011872 - part 1 of 2.zip" (Thingiverse "Download all files", built in the browser without login), unzipped next to it. The site split the archive in two; only part 1 was captured, and it holds all 17 STL files listed on the page
+Attribution text: "Gothic Building Components" by Petal3D (https://www.thingiverse.com/thing:6011872), CC BY 4.0; rose window from "Milano cathedral rose" by Calgon (https://www.thingiverse.com/thing:4296664, CC BY 4.0); window from "Gothic window" by Njorn (https://www.thingiverse.com/thing:3135053, CC BY 4.0); arch parts from "A Bit of Venice on the Warhammer 40k side!" by Earsling (https://www.thingiverse.com/thing:2498416); door/arch from "Arch" by Byzantium3D (https://www.thingiverse.com/thing:4165641, CC BY-NC 4.0)
+Notes: LICENCE WARNING: mixed upstream licences per the README. rosace_milano_280x205x7.stl (Calgon) and Gothic_Window.stl (Njorn) are clean CC BY 4.0. Door_* parts derive from Byzantium3D "Arch" (CC BY-NC 4.0). qtr_front1_top/bot derive from Earsling thing:2498416, whose page no longer loads, so its licence is unknown. Untextured STL.

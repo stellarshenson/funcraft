@@ -1,0 +1,119 @@
+{
+	"Ref": "registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice/s2pro-tts:0.2.0",
+	"Descriptor": {
+		"mediaType": "application/vnd.oci.image.manifest.v1+json",
+		"digest": "sha256:d334ef340da3d3ad4a51d3f19972107eb55980dd9e098a1dab9415463720398a",
+		"size": 4521,
+		"platform": {
+			"architecture": "amd64",
+			"os": "linux"
+		}
+	},
+	"Raw": "ewogICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLm1hbmlmZXN0LnYxK2pzb24iLAogICAgInNjaGVtYVZlcnNpb24iOiAyLAogICAgImNvbmZpZyI6IHsKICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UuY29uZmlnLnYxK2pzb24iLAogICAgICAgICJkaWdlc3QiOiAic2hhMjU2OmNhNzQxMjQ0MzBiNDAxNWE3NmJiMzY5M2I1NTdjODc2MDMyMjI1YmUzNzdjOTgzZTQyNzhjMDFhOWJhZjU2MzQiLAogICAgICAgICJzaXplIjogMTk0OTQKICAgIH0sCiAgICAibGF5ZXJzIjogWwogICAgICAgIHsKICAgICAgICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwKICAgICAgICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6NWE3ODEzZTA3MWJmYWRmMThhYWE2Y2E4MzE4YmU0ODI0YTliNjI5N2IzMjQwZjJjYzg0YzFkYjZmNDExMzA0MCIsCiAgICAgICAgICAgICJzaXplIjogMjk3NTQyOTAKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwKICAgICAgICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6YTEwMmYzNmQwOTJjMGU5ZTBiZWY4Yzk3ODU0ZjYwNmFmOTE1NmFhMzZhYjQwOGU2ZmE0Yjg4ZTI3MTI0YTdlNiIsCiAgICAgICAgICAgICJzaXplIjogNjk0NzEyOQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLAogICAgICAgICAgICAiZGlnZXN0IjogInNoYTI1NjowNWVjNzZlMzE1ODRlYzEwOTc4NWNjNzA0NWJkODhkZjAyNDA0MTEyMzNjMmZjZGFkNjZiNjIxYzY2MjAzNGMwIiwKICAgICAgICAgICAgInNpemUiOiA2NDI5MDYzNgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLAogICAgICAgICAgICAiZGlnZXN0IjogInNoYTI1NjozOTgxODI2NTZjNDcxZDZlY2NhM2MyZDZkMzBlOTcxOTNiNDBmZmM4MDI4YTk0NTE1MDkzOTYwMzIyZjNkNjRlIiwKICAgICAgICAgICAgInNpemUiOiAxODMKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwKICAgICAgICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6NzMzODlmYmQwODhmNWVkNWQ5ZmQyNThiYWNlZDU5ZGUwOTI5NzhiNGY0ODM5MjBlYTZkMDc0NTIyYTEwNTExOSIsCiAgICAgICAgICAgICJzaXplIjogNjg4NQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLAogICAgICAgICAgICAiZGlnZXN0IjogInNoYTI1NjpjYmI5MTc1YTliYzVmNjU1M2Y4YzBjNTAyNWVhOTUyMTg5OGI4YTM5NTZlZTI0Nzk4ZGMzNWMyNGM2MTg1MDUzIiwKICAgICAgICAgICAgInNpemUiOiAyMDU4MDA4MzgyCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsCiAgICAgICAgICAgICJkaWdlc3QiOiAic2hhMjU2OjNkNmFiOGM3OTljZGEyZjRjNmE2Mjc3YjBlMjRkZDIyMzFjNWRlODNiMDMxNjk2OGI3Y2NlODExNTZiYjhiZTAiLAogICAgICAgICAgICAic2l6ZSI6IDU5NjE4CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsCiAgICAgICAgICAgICJkaWdlc3QiOiAic2hhMjU2OjcyMDkwOTdiZmI5OGQ2ZjhiNDIyOTg0NDgwZjFmZGRlYWQ1ZWE2MmY4OTAwZmY2YjY1NDhlMDYwYjcxYWNhNzYiLAogICAgICAgICAgICAic2l6ZSI6IDE2ODQKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwKICAgICAgICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6NTQ1YTNhZGE1YjZiYzYxMmExMWMxM2E2NTk3NzVkNjdlZWRhNWE2MTYxNWU3ZjQ5Yzc2ZWNkMjRhZGNhZDYyNiIsCiAgICAgICAgICAgICJzaXplIjogMTUyNAogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubGF5ZXIudjEudGFyK2d6aXAiLAogICAgICAgICAgICAiZGlnZXN0IjogInNoYTI1NjpkZDI5ZjlkNDhmNGJkNmFhNDNlYmFlODM5ODcwZmQ2MzZhNzRmZTA3M2I3MGNiMDhkMGM5ZTExY2NiN2Q4NGNlIiwKICAgICAgICAgICAgInNpemUiOiAzMDM2NDQxNjUKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwKICAgICAgICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6MWI5Yjg5YjgxMWM1ODAxZWM3ZmIwOGFiODMwYTlhMmZjOGVmYzVhNjEyZWVkODhhNjFlZWNkMTBiOTcxMGFiYiIsCiAgICAgICAgICAgICJzaXplIjogMTg5NzE4OTAKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6MWQ5YzM0NzViMGViZmJmN2ZiMmFlYjYwM2E0N2YzNDJjMWJkNmUyNGVhNDI3YTIzMzE1NDljZWMzNTRmNGYxMiIsCiAgICAgICAgICAgICJzaXplIjogODI2OQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubGF5ZXIudjEudGFyK2d6aXAiLAogICAgICAgICAgICAiZGlnZXN0IjogInNoYTI1NjoxMjgwYjM0MTEyZTVmY2Y1MjQ0OTU1NGE2YzZiYWZlZGI5NDk4NjE3MjJlMzE4ZjFmZjEzNmY1ZDBmMTJkMTc1IiwKICAgICAgICAgICAgInNpemUiOiA0MDAwMzg1NDQ2CiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLm9jaS5pbWFnZS5sYXllci52MS50YXIrZ3ppcCIsCiAgICAgICAgICAgICJkaWdlc3QiOiAic2hhMjU2OmQ2N2ZkNDhhOGYzOTU5MjAzNzM3NWVjY2I2OTRlMTJmNDcwMGFlZTFhOTQwOWNiN2VjODkwNTc2ZWE1ZDFjY2MiLAogICAgICAgICAgICAic2l6ZSI6IDI4OTEzMjI1NQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubGF5ZXIudjEudGFyK2d6aXAiLAogICAgICAgICAgICAiZGlnZXN0IjogInNoYTI1Njo4ZjU1NmJkZGQ3OTdhYzMxZTkyNzkwMGU2NTFlZDVkM2YwN2Y4MjRkNjBhNzE4YTc3YjMwMjU5NGQ5OTNmMTAwIiwKICAgICAgICAgICAgInNpemUiOiA5MgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLAogICAgICAgICAgICAiZGlnZXN0IjogInNoYTI1NjpiMzRiNDY4ZDAzNWU0YWY0NzA2MmM3MzU2YWI1ZDBjYjU4ZDQwN2FkZTM4Nzk3YWZmN2YwNjRiNjY3OGUyZDBlIiwKICAgICAgICAgICAgInNpemUiOiAzMjIyCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsCiAgICAgICAgICAgICJkaWdlc3QiOiAic2hhMjU2OjBlZWExN2Y5NjgwNTRhYWUxZmZjNGJkZjZmZDc1YjY5NWRjZTE2MjZlMDBmNWRlZDI2NDhkZDllMWQ3MDNjNjIiLAogICAgICAgICAgICAic2l6ZSI6IDM0NDgKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwKICAgICAgICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6YzllYmMzNDkyZmY3Y2QxMzdlNTRiYmE3NzI4M2E0MTA0YWNlZjIwOTA3OGM2MDY0NmRkYWI2ZTgzMmMwODQ5ZCIsCiAgICAgICAgICAgICJzaXplIjogODE3MQogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLAogICAgICAgICAgICAiZGlnZXN0IjogInNoYTI1NjphODNmMmQzY2EyOTg4ZjMzZWI2ODQzMjg5MThiYzAwM2RhMTM5YTZlNGI4NTUwMGEzZTk0NWVhYTAzMTk1ZTVjIiwKICAgICAgICAgICAgInNpemUiOiAxMjU1NjUxCiAgICAgICAgfQogICAgXQp9",
+	"OCIManifest": {
+		"mediaType": "application/vnd.oci.image.manifest.v1+json",
+		"schemaVersion": 2,
+		"config": {
+			"mediaType": "application/vnd.oci.image.config.v1+json",
+			"digest": "sha256:ca74124430b4015a76bb3693b557c876032225be377c983e4278c01a9baf5634",
+			"size": 19494
+		},
+		"layers": [
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:5a7813e071bfadf18aaa6ca8318be4824a9b6297b3240f2cc84c1db6f4113040",
+				"size": 29754290
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:a102f36d092c0e9e0bef8c97854f606af9156aa36ab408e6fa4b88e27124a7e6",
+				"size": 6947129
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:05ec76e31584ec109785cc7045bd88df0240411233c2fcdad66b621c662034c0",
+				"size": 64290636
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:398182656c471d6ecca3c2d6d30e97193b40ffc8028a94515093960322f3d64e",
+				"size": 183
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:73389fbd088f5ed5d9fd258baced59de092978b4f483920ea6d074522a105119",
+				"size": 6885
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:cbb9175a9bc5f6553f8c0c5025ea9521898b8a3956ee24798dc35c24c6185053",
+				"size": 2058008382
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:3d6ab8c799cda2f4c6a6277b0e24dd2231c5de83b0316968b7cce81156bb8be0",
+				"size": 59618
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:7209097bfb98d6f8b422984480f1fddead5ea62f8900ff6b6548e060b71aca76",
+				"size": 1684
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:545a3ada5b6bc612a11c13a659775d67eeda5a61615e7f49c76ecd24adcad626",
+				"size": 1524
+			},
+			{
+				"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+				"digest": "sha256:dd29f9d48f4bd6aa43ebae839870fd636a74fe073b70cb08d0c9e11ccb7d84ce",
+				"size": 303644165
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:1b9b89b811c5801ec7fb08ab830a9a2fc8efc5a612eed88a61eecd10b9710abb",
+				"size": 18971890
+			},
+			{
+				"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+				"digest": "sha256:1d9c3475b0ebfbf7fb2aeb603a47f342c1bd6e24ea427a2331549cec354f4f12",
+				"size": 8269
+			},
+			{
+				"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+				"digest": "sha256:1280b34112e5fcf52449554a6c6bafedb949861722e318f1ff136f5d0f12d175",
+				"size": 4000385446
+			},
+			{
+				"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+				"digest": "sha256:d67fd48a8f39592037375eccb694e12f4700aee1a9409cb7ec890576ea5d1ccc",
+				"size": 289132255
+			},
+			{
+				"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+				"digest": "sha256:8f556bddd797ac31e927900e651ed5d3f07f824d60a718a77b302594d993f100",
+				"size": 92
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:b34b468d035e4af47062c7356ab5d0cb58d407ade38797aff7f064b6678e2d0e",
+				"size": 3222
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:0eea17f968054aae1ffc4bdf6fd75b695dce1626e00f5ded2648dd9e1d703c62",
+				"size": 3448
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:c9ebc3492ff7cd137e54bba77283a4104acef209078c60646ddab6e832c0849d",
+				"size": 8171
+			},
+			{
+				"mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+				"digest": "sha256:a83f2d3ca2988f33eb684328918bc003da139a6e4b85500a3e945eaa03195e5c",
+				"size": 1255651
+			}
+		]
+	}
+}

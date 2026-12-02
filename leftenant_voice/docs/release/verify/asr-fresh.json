@@ -1,0 +1,2537 @@
+{
+ "out/trial/status-grimaldus-s2pro-fixed.mp3": {
+  "text": "Star Colonel, hear the state of the work. Seven voices now exist, and the fish model is the main one. Your verdict on Grimaldus stands, his fish speech is accepted. The voice of Prince Durin was too polluted, and it was removed. King Durin was built from twenty seconds of his own words. Both of his speeches are finished, though they are quiet. The tests of consistency between paragraphs are closed. Matching the loudness made the levels even, but pace and pitch still varied, and the folders were scrapped on your order. The fish weights on the network storage were checked file by file. All twenty four files match. Now the work goes on. Michael Sheen is built, and his first speech is finished. The Doctor, spoken by Peter Capaldi, is built, and his speeches wait in the queue. There is no official four bit floating point model, so the four bit integer model is used. It needs twenty seven gigabytes of memory instead of forty two, but it renders more slowly. This is the plan. First finish the four bit speeches of Sheen and the Doctor, and measure them beside the standard ones. Then hand you the list to compare by ear, add the new voices to the build, and archive the four bit model on the storage. One question waits for your word, which voices do we keep?",
+  "words": [
+   {
+    "text": "Star",
+    "start": 0.0,
+    "end": 0.6395986622073578
+   },
+   {
+    "text": "Colonel,",
+    "start": 0.6395986622073578,
+    "end": 1.439096989966555
+   },
+   {
+    "text": "hear",
+    "start": 1.439096989966555,
+    "end": 1.9187959866220736
+   },
+   {
+    "text": "the",
+    "start": 1.9187959866220736,
+    "end": 2.1586454849498327
+   },
+   {
+    "text": "state",
+    "start": 2.1586454849498327,
+    "end": 2.4784448160535115
+   },
+   {
+    "text": "of",
+    "start": 2.4784448160535115,
+    "end": 2.638344481605351
+   },
+   {
+    "text": "the",
+    "start": 2.638344481605351,
+    "end": 2.7982441471571904
+   },
+   {
+    "text": "work.",
+    "start": 2.7982441471571904,
+    "end": 3.2800000000000002
+   },
+   {
+    "text": "Seven",
+    "start": 3.7600000000000002,
+    "end": 4.397240802675585
+   },
+   {
+    "text": "voices",
+    "start": 4.397240802675585,
+    "end": 4.956889632107023
+   },
+   {
+    "text": "now",
+    "start": 4.956889632107023,
+    "end": 5.276688963210702
+   },
+   {
+    "text": "exist,",
+    "start": 5.276688963210702,
+    "end": 5.8500000000000005
+   },
+   {
+    "text": "and",
+    "start": 6.1000000000000005,
+    "end": 6.316036789297659
+   },
+   {
+    "text": "the",
+    "start": 6.316036789297659,
+    "end": 6.475936454849498
+   },
+   {
+    "text": "fish",
+    "start": 6.475936454849498,
+    "end": 6.795735785953177
+   },
+   {
+    "text": "model",
+    "start": 6.795735785953177,
+    "end": 7.115535117056856
+   },
+   {
+    "text": "is",
+    "start": 7.115535117056856,
+    "end": 7.275434782608696
+   },
+   {
+    "text": "the",
+    "start": 7.275434782608696,
+    "end": 7.435334448160535
+   },
+   {
+    "text": "main",
+    "start": 7.435334448160535,
+    "end": 7.755133779264214
+   },
+   {
+    "text": "one.",
+    "start": 7.755133779264214,
+    "end": 8.02
+   },
+   {
+    "text": "Your",
+    "start": 8.68,
+    "end": 9.03433110367893
+   },
+   {
+    "text": "verdict",
+    "start": 9.03433110367893,
+    "end": 9.593979933110367
+   },
+   {
+    "text": "on",
+    "start": 9.593979933110367,
+    "end": 9.833829431438128
+   },
+   {
+    "text": "Grimaldus",
+    "start": 9.833829431438128,
+    "end": 10.633327759197323
+   },
+   {
+    "text": "stands,",
+    "start": 10.633327759197323,
+    "end": 11.43282608695652
+   },
+   {
+    "text": "his",
+    "start": 11.43282608695652,
+    "end": 11.7526254180602
+   },
+   {
+    "text": "fish",
+    "start": 11.7526254180602,
+    "end": 12.1523745819398
+   },
+   {
+    "text": "speech",
+    "start": 12.1523745819398,
+    "end": 12.712023411371238
+   },
+   {
+    "text": "is",
+    "start": 12.712023411371238,
+    "end": 12.951872909698997
+   },
+   {
+    "text": "accepted.",
+    "start": 12.951872909698997,
+    "end": 13.71
+   },
+   {
+    "text": "The",
+    "start": 14.49,
+    "end": 14.71076923076923
+   },
+   {
+    "text": "voice",
+    "start": 14.71076923076923,
+    "end": 15.03056856187291
+   },
+   {
+    "text": "of",
+    "start": 15.03056856187291,
+    "end": 15.190468227424748
+   },
+   {
+    "text": "Prince",
+    "start": 15.190468227424748,
+    "end": 15.590217391304348
+   },
+   {
+    "text": "Durin",
+    "start": 15.590217391304348,
+    "end": 16.069916387959864
+   },
+   {
+    "text": "was",
+    "start": 16.069916387959864,
+    "end": 16.309765886287625
+   },
+   {
+    "text": "too",
+    "start": 16.309765886287625,
+    "end": 16.549615384615382
+   },
+   {
+    "text": "polluted,",
+    "start": 16.549615384615382,
+    "end": 17.34911371237458
+   },
+   {
+    "text": "and",
+    "start": 17.34911371237458,
+    "end": 17.509013377926422
+   },
+   {
+    "text": "it",
+    "start": 17.509013377926422,
+    "end": 17.66891304347826
+   },
+   {
+    "text": "was",
+    "start": 17.66891304347826,
+    "end": 17.90876254180602
+   },
+   {
+    "text": "removed.",
+    "start": 17.90876254180602,
+    "end": 18.6
+   },
+   {
+    "text": "King",
+    "start": 19.11,
+    "end": 19.507759197324415
+   },
+   {
+    "text": "Durin",
+    "start": 19.507759197324415,
+    "end": 19.987458193979933
+   },
+   {
+    "text": "was",
+    "start": 19.987458193979933,
+    "end": 20.147357859531773
+   },
+   {
+    "text": "built",
+    "start": 20.147357859531773,
+    "end": 20.46715719063545
+   },
+   {
+    "text": "from",
+    "start": 20.46715719063545,
+    "end": 20.70700668896321
+   },
+   {
+    "text": "twenty",
+    "start": 20.70700668896321,
+    "end": 21.10675585284281
+   },
+   {
+    "text": "seconds",
+    "start": 21.10675585284281,
+    "end": 21.506505016722407
+   },
+   {
+    "text": "of",
+    "start": 21.506505016722407,
+    "end": 21.666404682274248
+   },
+   {
+    "text": "his",
+    "start": 21.666404682274248,
+    "end": 21.826304347826085
+   },
+   {
+    "text": "own",
+    "start": 21.826304347826085,
+    "end": 22.146103678929766
+   },
+   {
+    "text": "words.",
+    "start": 22.146103678929766,
+    "end": 22.72
+   },
+   {
+    "text": "Both",
+    "start": 23.45,
+    "end": 23.74510033444816
+   },
+   {
+    "text": "of",
+    "start": 23.74510033444816,
+    "end": 23.904999999999998
+   },
+   {
+    "text": "his",
+    "start": 23.904999999999998,
+    "end": 24.064899665551838
+   },
+   {
+    "text": "speeches",
+    "start": 24.064899665551838,
+    "end": 24.544598662207356
+   },
+   {
+    "text": "are",
+    "start": 24.544598662207356,
+    "end": 24.704498327759197
+   },
+   {
+    "text": "finished,",
+    "start": 24.704498327759197,
+    "end": 25.13
+   },
+   {
+    "text": "though",
+    "start": 25.46,
+    "end": 25.663896321070233
+   },
+   {
+    "text": "they",
+    "start": 25.663896321070233,
+    "end": 25.823795986622073
+   },
+   {
+    "text": "are",
+    "start": 25.823795986622073,
+    "end": 26.06364548494983
+   },
+   {
+    "text": "quiet.",
+    "start": 26.06364548494983,
+    "end": 26.580000000000002
+   },
+   {
+    "text": "The",
+    "start": 27.12,
+    "end": 27.342842809364548
+   },
+   {
+    "text": "tests",
+    "start": 27.342842809364548,
+    "end": 27.822541806020066
+   },
+   {
+    "text": "of",
+    "start": 27.822541806020066,
+    "end": 27.982441471571907
+   },
+   {
+    "text": "consistency",
+    "start": 27.982441471571907,
+    "end": 28.781939799331102
+   },
+   {
+    "text": "between",
+    "start": 28.781939799331102,
+    "end": 29.26163879598662
+   },
+   {
+    "text": "paragraphs",
+    "start": 29.26163879598662,
+    "end": 29.82128762541806
+   },
+   {
+    "text": "are",
+    "start": 29.82128762541806,
+    "end": 29.9811872909699
+   },
+   {
+    "text": "closed.",
+    "start": 29.9811872909699,
+    "end": 30.560000000000002
+   },
+   {
+    "text": "Matching",
+    "start": 31.1,
+    "end": 31.580183946488294
+   },
+   {
+    "text": "the",
+    "start": 31.580183946488294,
+    "end": 31.740083612040134
+   },
+   {
+    "text": "loudness",
+    "start": 31.740083612040134,
+    "end": 32.37968227424749
+   },
+   {
+    "text": "made",
+    "start": 32.37968227424749,
+    "end": 32.61953177257525
+   },
+   {
+    "text": "the",
+    "start": 32.61953177257525,
+    "end": 32.77943143812709
+   },
+   {
+    "text": "levels",
+    "start": 32.77943143812709,
+    "end": 33.259130434782605
+   },
+   {
+    "text": "even,",
+    "start": 33.259130434782605,
+    "end": 33.73882943143813
+   },
+   {
+    "text": "but",
+    "start": 33.73882943143813,
+    "end": 33.978678929765884
+   },
+   {
+    "text": "pace",
+    "start": 33.978678929765884,
+    "end": 34.458377926421406
+   },
+   {
+    "text": "and",
+    "start": 34.458377926421406,
+    "end": 34.69822742474916
+   },
+   {
+    "text": "pitch",
+    "start": 34.69822742474916,
+    "end": 35.09797658862876
+   },
+   {
+    "text": "still",
+    "start": 35.09797658862876,
+    "end": 35.49772575250836
+   },
+   {
+    "text": "varied,",
+    "start": 35.49772575250836,
+    "end": 35.95
+   },
+   {
+    "text": "and",
+    "start": 36.37717391304348,
+    "end": 36.38
+   },
+   {
+    "text": "the",
+    "start": 36.38,
+    "end": 36.776923076923076
+   },
+   {
+    "text": "folders",
+    "start": 36.776923076923076,
+    "end": 37.2566220735786
+   },
+   {
+    "text": "were",
+    "start": 37.2566220735786,
+    "end": 37.496471571906355
+   },
+   {
+    "text": "scrapped",
+    "start": 37.496471571906355,
+    "end": 38.05612040133779
+   },
+   {
+    "text": "on",
+    "start": 38.05612040133779,
+    "end": 38.216020066889634
+   },
+   {
+    "text": "your",
+    "start": 38.216020066889634,
+    "end": 38.45586956521739
+   },
+   {
+    "text": "order.",
+    "start": 38.45586956521739,
+    "end": 38.89
+   },
+   {
+    "text": "The",
+    "start": 40.18,
+    "end": 40.29471571906355
+   },
+   {
+    "text": "fish",
+    "start": 40.29471571906355,
+    "end": 40.61451505016722
+   },
+   {
+    "text": "weights",
+    "start": 40.61451505016722,
+    "end": 41.01426421404682
+   },
+   {
+    "text": "on",
+    "start": 41.01426421404682,
+    "end": 41.17416387959866
+   },
+   {
+    "text": "the",
+    "start": 41.17416387959866,
+    "end": 41.25411371237458
+   },
+   {
+    "text": "network",
+    "start": 41.25411371237458,
+    "end": 41.81376254180602
+   },
+   {
+    "text": "storage",
+    "start": 41.81376254180602,
+    "end": 42.37341137123746
+   },
+   {
+    "text": "were",
+    "start": 42.37341137123746,
+    "end": 42.53331103678929
+   },
+   {
+    "text": "checked",
+    "start": 42.53331103678929,
+    "end": 43.013010033444814
+   },
+   {
+    "text": "file",
+    "start": 43.013010033444814,
+    "end": 43.332809364548496
+   },
+   {
+    "text": "by",
+    "start": 43.332809364548496,
+    "end": 43.65260869565217
+   },
+   {
+    "text": "file.",
+    "start": 43.65260869565217,
+    "end": 44.11
+   },
+   {
+    "text": "All",
+    "start": 44.550000000000004,
+    "end": 45.25160535117057
+   },
+   {
+    "text": "twenty",
+    "start": 45.25160535117057,
+    "end": 45.57140468227425
+   },
+   {
+    "text": "four",
+    "start": 45.57140468227425,
+    "end": 45.97115384615385
+   },
+   {
+    "text": "files",
+    "start": 45.97115384615385,
+    "end": 46.530802675585285
+   },
+   {
+    "text": "match.",
+    "start": 46.530802675585285,
+    "end": 47.02
+   },
+   {
+    "text": "Now",
+    "start": 47.56,
+    "end": 47.809999999999995
+   },
+   {
+    "text": "the",
+    "start": 47.809999999999995,
+    "end": 48.04984949832776
+   },
+   {
+    "text": "work",
+    "start": 48.04984949832776,
+    "end": 48.529548494983274
+   },
+   {
+    "text": "goes",
+    "start": 48.529548494983274,
+    "end": 48.849347826086955
+   },
+   {
+    "text": "on.",
+    "start": 48.849347826086955,
+    "end": 49.19
+   },
+   {
+    "text": "Michael",
+    "start": 49.76,
+    "end": 50.28844481605351
+   },
+   {
+    "text": "Sheen",
+    "start": 50.28844481605351,
+    "end": 50.68819397993311
+   },
+   {
+    "text": "is",
+    "start": 50.68819397993311,
+    "end": 50.92804347826087
+   },
+   {
+    "text": "built,",
+    "start": 50.92804347826087,
+    "end": 51.5
+   },
+   {
+    "text": "and",
+    "start": 52.04,
+    "end": 52.207240802675585
+   },
+   {
+    "text": "his",
+    "start": 52.207240802675585,
+    "end": 52.52704013377926
+   },
+   {
+    "text": "first",
+    "start": 52.52704013377926,
+    "end": 53.00673913043478
+   },
+   {
+    "text": "speech",
+    "start": 53.00673913043478,
+    "end": 53.78
+   },
+   {
+    "text": "is",
+    "start": 54.12603678929766,
+    "end": 54.15
+   },
+   {
+    "text": "finished.",
+    "start": 54.15,
+    "end": 55.109397993311035
+   },
+   {
+    "text": "The",
+    "start": 55.63,
+    "end": 55.80498327759197
+   },
+   {
+    "text": "Doctor,",
+    "start": 55.80498327759197,
+    "end": 56.44458193979933
+   },
+   {
+    "text": "spoken",
+    "start": 56.44458193979933,
+    "end": 56.92428093645485
+   },
+   {
+    "text": "by",
+    "start": 56.92428093645485,
+    "end": 57.16413043478261
+   },
+   {
+    "text": "Peter",
+    "start": 57.16413043478261,
+    "end": 57.48392976588629
+   },
+   {
+    "text": "Capaldi,",
+    "start": 57.48392976588629,
+    "end": 58.043578595317726
+   },
+   {
+    "text": "is",
+    "start": 58.043578595317726,
+    "end": 58.28342809364548
+   },
+   {
+    "text": "built,",
+    "start": 58.28342809364548,
+    "end": 58.68317725752508
+   },
+   {
+    "text": "and",
+    "start": 58.68317725752508,
+    "end": 58.84307692307692
+   },
+   {
+    "text": "his",
+    "start": 58.84307692307692,
+    "end": 59.08292642140468
+   },
+   {
+    "text": "speeches",
+    "start": 59.08292642140468,
+    "end": 59.72252508361204
+   },
+   {
+    "text": "wait",
+    "start": 59.72252508361204,
+    "end": 59.9623745819398
+   },
+   {
+    "text": "in",
+    "start": 59.9623745819398,
+    "end": 60.12227424749164
+   },
+   {
+    "text": "the",
+    "start": 60.12227424749164,
+    "end": 60.28217391304348
+   },
+   {
+    "text": "queue.",
+    "start": 60.28217391304348,
+    "end": 60.800000000000004
+   },
+   {
+    "text": "There",
+    "start": 61.56,
+    "end": 61.72127090301003
+   },
+   {
+    "text": "is",
+    "start": 61.72127090301003,
+    "end": 61.88117056856187
+   },
+   {
+    "text": "no",
+    "start": 61.88117056856187,
+    "end": 62.04107023411371
+   },
+   {
+    "text": "official",
+    "start": 62.04107023411371,
+    "end": 62.680668896321066
+   },
+   {
+    "text": "four",
+    "start": 62.680668896321066,
+    "end": 62.92051839464883
+   },
+   {
+    "text": "bit",
+    "start": 62.92051839464883,
+    "end": 63.240317725752504
+   },
+   {
+    "text": "floating",
+    "start": 63.240317725752504,
+    "end": 63.79996655518394
+   },
+   {
+    "text": "point",
+    "start": 63.79996655518394,
+    "end": 64.19971571906355
+   },
+   {
+    "text": "model,",
+    "start": 64.19971571906355,
+    "end": 64.8393143812709
+   },
+   {
+    "text": "so",
+    "start": 64.8393143812709,
+    "end": 65.07916387959865
+   },
+   {
+    "text": "the",
+    "start": 65.07916387959865,
+    "end": 65.2390635451505
+   },
+   {
+    "text": "four",
+    "start": 65.2390635451505,
+    "end": 65.47891304347826
+   },
+   {
+    "text": "bit",
+    "start": 65.47891304347826,
+    "end": 65.87866220735786
+   },
+   {
+    "text": "integer",
+    "start": 65.87866220735786,
+    "end": 66.35836120401338
+   },
+   {
+    "text": "model",
+    "start": 66.35836120401338,
+    "end": 66.67816053511706
+   },
+   {
+    "text": "is",
+    "start": 66.67816053511706,
+    "end": 66.91801003344482
+   },
+   {
+    "text": "used.",
+    "start": 66.91801003344482,
+    "end": 67.36
+   },
+   {
+    "text": "It",
+    "start": 67.85,
+    "end": 68.03730769230769
+   },
+   {
+    "text": "needs",
+    "start": 68.03730769230769,
+    "end": 68.43705685618728
+   },
+   {
+    "text": "twenty",
+    "start": 68.43705685618728,
+    "end": 68.83680602006689
+   },
+   {
+    "text": "seven",
+    "start": 68.83680602006689,
+    "end": 69.23655518394649
+   },
+   {
+    "text": "gigabytes",
+    "start": 69.23655518394649,
+    "end": 69.79620401337793
+   },
+   {
+    "text": "of",
+    "start": 69.79620401337793,
+    "end": 70.03605351170569
+   },
+   {
+    "text": "memory",
+    "start": 70.03605351170569,
+    "end": 70.35585284280936
+   },
+   {
+    "text": "instead",
+    "start": 70.35585284280936,
+    "end": 70.67565217391304
+   },
+   {
+    "text": "of",
+    "start": 70.67565217391304,
+    "end": 70.83555183946488
+   },
+   {
+    "text": "forty",
+    "start": 70.83555183946488,
+    "end": 71.15535117056857
+   },
+   {
+    "text": "two,",
+    "start": 71.15535117056857,
+    "end": 71.59
+   },
+   {
+    "text": "but",
+    "start": 71.95484949832776,
+    "end": 71.97
+   },
+   {
+    "text": "it",
+    "start": 71.97,
+    "end": 72.27464882943144
+   },
+   {
+    "text": "renders",
+    "start": 72.27464882943144,
+    "end": 72.75434782608696
+   },
+   {
+    "text": "more",
+    "start": 72.75434782608696,
+    "end": 73.07414715719064
+   },
+   {
+    "text": "slowly.",
+    "start": 73.07414715719064,
+    "end": 73.68
+   },
+   {
+    "text": "This",
+    "start": 74.25,
+    "end": 74.99294314381271
+   },
+   {
+    "text": "is",
+    "start": 74.99294314381271,
+    "end": 75.23279264214047
+   },
+   {
+    "text": "the",
+    "start": 75.23279264214047,
+    "end": 75.47264214046822
+   },
+   {
+    "text": "plan.",
+    "start": 75.47264214046822,
+    "end": 76.02
+   },
+   {
+    "text": "First",
+    "start": 76.5,
+    "end": 77.15158862876254
+   },
+   {
+    "text": "finish",
+    "start": 77.15158862876254,
+    "end": 77.55133779264214
+   },
+   {
+    "text": "the",
+    "start": 77.55133779264214,
+    "end": 77.71123745819398
+   },
+   {
+    "text": "four",
+    "start": 77.71123745819398,
+    "end": 77.95108695652173
+   },
+   {
+    "text": "bit",
+    "start": 77.95108695652173,
+    "end": 78.35083612040134
+   },
+   {
+    "text": "speeches",
+    "start": 78.35083612040134,
+    "end": 78.83053511705685
+   },
+   {
+    "text": "of",
+    "start": 78.83053511705685,
+    "end": 79.07038461538461
+   },
+   {
+    "text": "Sheen",
+    "start": 79.07038461538461,
+    "end": 79.47013377926422
+   },
+   {
+    "text": "and",
+    "start": 79.47013377926422,
+    "end": 79.55008361204013
+   },
+   {
+    "text": "the",
+    "start": 79.55008361204013,
+    "end": 79.70998327759197
+   },
+   {
+    "text": "Doctor,",
+    "start": 79.70998327759197,
+    "end": 80.21000000000001
+   },
+   {
+    "text": "and",
+    "start": 80.48,
+    "end": 80.669381270903
+   },
+   {
+    "text": "measure",
+    "start": 80.669381270903,
+    "end": 80.98918060200668
+   },
+   {
+    "text": "them",
+    "start": 80.98918060200668,
+    "end": 81.22903010033444
+   },
+   {
+    "text": "beside",
+    "start": 81.22903010033444,
+    "end": 81.62877926421405
+   },
+   {
+    "text": "the",
+    "start": 81.62877926421405,
+    "end": 81.8686287625418
+   },
+   {
+    "text": "standard",
+    "start": 81.8686287625418,
+    "end": 82.34832775919732
+   },
+   {
+    "text": "ones.",
+    "start": 82.34832775919732,
+    "end": 82.86
+   },
+   {
+    "text": "Then",
+    "start": 83.30772575250836,
+    "end": 83.36
+   },
+   {
+    "text": "hand",
+    "start": 83.36,
+    "end": 83.8673745819398
+   },
+   {
+    "text": "you",
+    "start": 83.8673745819398,
+    "end": 84.02727424749163
+   },
+   {
+    "text": "the",
+    "start": 84.02727424749163,
+    "end": 84.18717391304348
+   },
+   {
+    "text": "list",
+    "start": 84.18717391304348,
+    "end": 84.50697324414715
+   },
+   {
+    "text": "to",
+    "start": 84.50697324414715,
+    "end": 84.666872909699
+   },
+   {
+    "text": "compare",
+    "start": 84.666872909699,
+    "end": 85.14657190635451
+   },
+   {
+    "text": "by",
+    "start": 85.14657190635451,
+    "end": 85.46637123745819
+   },
+   {
+    "text": "ear,",
+    "start": 85.46637123745819,
+    "end": 85.84
+   },
+   {
+    "text": "add",
+    "start": 86.18,
+    "end": 86.42576923076923
+   },
+   {
+    "text": "the",
+    "start": 86.42576923076923,
+    "end": 86.50571906354514
+   },
+   {
+    "text": "new",
+    "start": 86.50571906354514,
+    "end": 86.82551839464882
+   },
+   {
+    "text": "voices",
+    "start": 86.82551839464882,
+    "end": 87.30521739130434
+   },
+   {
+    "text": "to",
+    "start": 87.30521739130434,
+    "end": 87.46511705685619
+   },
+   {
+    "text": "the",
+    "start": 87.46511705685619,
+    "end": 87.62501672240802
+   },
+   {
+    "text": "build,",
+    "start": 87.62501672240802,
+    "end": 88.26461538461538
+   },
+   {
+    "text": "and",
+    "start": 88.26461538461538,
+    "end": 88.50446488294314
+   },
+   {
+    "text": "archive",
+    "start": 88.50446488294314,
+    "end": 89.06411371237458
+   },
+   {
+    "text": "the",
+    "start": 89.06411371237458,
+    "end": 89.22401337792641
+   },
+   {
+    "text": "four",
+    "start": 89.22401337792641,
+    "end": 89.54381270903009
+   },
+   {
+    "text": "bit",
+    "start": 89.54381270903009,
+    "end": 89.86361204013377
+   },
+   {
+    "text": "model",
+    "start": 89.86361204013377,
+    "end": 90.26336120401338
+   },
+   {
+    "text": "on",
+    "start": 90.26336120401338,
+    "end": 90.42326086956521
+   },
+   {
+    "text": "the",
+    "start": 90.42326086956521,
+    "end": 90.58316053511706
+   },
+   {
+    "text": "storage.",
+    "start": 90.58316053511706,
+    "end": 91.33
+   },
+   {
+    "text": "One",
+    "start": 91.81,
+    "end": 92.18215719063545
+   },
+   {
+    "text": "question",
+    "start": 92.18215719063545,
+    "end": 92.74180602006689
+   },
+   {
+    "text": "waits",
+    "start": 92.74180602006689,
+    "end": 93.06160535117057
+   },
+   {
+    "text": "for",
+    "start": 93.06160535117057,
+    "end": 93.2215050167224
+   },
+   {
+    "text": "your",
+    "start": 93.2215050167224,
+    "end": 93.46135451505016
+   },
+   {
+    "text": "word,",
+    "start": 93.46135451505016,
+    "end": 93.86110367892977
+   },
+   {
+    "text": "which",
+    "start": 93.86110367892977,
+    "end": 94.18090301003345
+   },
+   {
+    "text": "voices",
+    "start": 94.18090301003345,
+    "end": 94.66060200668896
+   },
+   {
+    "text": "do",
+    "start": 94.66060200668896,
+    "end": 94.8205016722408
+   },
+   {
+    "text": "we",
+    "start": 94.8205016722408,
+    "end": 95.06035117056855
+   },
+   {
+    "text": "keep?",
+    "start": 95.06035117056855,
+    "end": 95.52
+   }
+  ]
+ },
+ "tmp/workflows/release/hiss-repro.mp3": {
+  "text": "Star Colonel, hear the state of the work. Seven voices now exist, and the fish model is the main one. Your verdict on Grimaldi stands. His fish speech is accepted. The voice of Prince Durin was too polluted and it was removed. King Durin was built from twenty seconds of his own words. Both of his speeches are finished, though they are quiet. The tests of consistency between paragraphs are closed. Matching the loudness made the levels even, but pace and pitch still varied, and the folders were scrapped on your order. The fish weights on the network storage were checked file by file. All twenty four files match. Now the work goes on. Michael Sheen is built, and his first speech is finished. The Doctor, spoken by Peter Capaldi, is built, and his speeches wait in the queue. There is no official four bit floating point model, so the four bit integer model is used. It needs twenty seven gigabytes of memory instead of forty two, but it renders more slowly. This is the plan. First, finish the four bit speeches of Sheen and the Doctor, and measure them beside the standard ones. Then hand you the list to compare by ear, add the new voices to the build, and archive the four bit model on the storage. One question waits for your word. Which voices do we keep?",
+  "words": [
+   {
+    "text": "Star",
+    "start": 0.0,
+    "end": 0.56
+   },
+   {
+    "text": "Colonel,",
+    "start": 0.56,
+    "end": 0.99
+   },
+   {
+    "text": "hear",
+    "start": 1.31,
+    "end": 1.76
+   },
+   {
+    "text": "the",
+    "start": 1.76,
+    "end": 2.0
+   },
+   {
+    "text": "state",
+    "start": 2.0,
+    "end": 2.32
+   },
+   {
+    "text": "of",
+    "start": 2.32,
+    "end": 2.48
+   },
+   {
+    "text": "the",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "work.",
+    "start": 2.56,
+    "end": 3.0100000000000002
+   },
+   {
+    "text": "Seven",
+    "start": 3.49,
+    "end": 4.16
+   },
+   {
+    "text": "voices",
+    "start": 4.16,
+    "end": 4.72
+   },
+   {
+    "text": "now",
+    "start": 4.72,
+    "end": 5.04
+   },
+   {
+    "text": "exist,",
+    "start": 5.04,
+    "end": 5.67
+   },
+   {
+    "text": "and",
+    "start": 6.17,
+    "end": 6.4
+   },
+   {
+    "text": "the",
+    "start": 6.4,
+    "end": 6.5600000000000005
+   },
+   {
+    "text": "fish",
+    "start": 6.5600000000000005,
+    "end": 6.96
+   },
+   {
+    "text": "model",
+    "start": 6.96,
+    "end": 7.36
+   },
+   {
+    "text": "is",
+    "start": 7.36,
+    "end": 7.5200000000000005
+   },
+   {
+    "text": "the",
+    "start": 7.5200000000000005,
+    "end": 7.76
+   },
+   {
+    "text": "main",
+    "start": 7.76,
+    "end": 8.08
+   },
+   {
+    "text": "one.",
+    "start": 8.08,
+    "end": 8.370000000000001
+   },
+   {
+    "text": "Your",
+    "start": 8.89,
+    "end": 9.28
+   },
+   {
+    "text": "verdict",
+    "start": 9.28,
+    "end": 9.84
+   },
+   {
+    "text": "on",
+    "start": 9.84,
+    "end": 10.08
+   },
+   {
+    "text": "Grimaldi",
+    "start": 10.08,
+    "end": 10.96
+   },
+   {
+    "text": "stands.",
+    "start": 10.96,
+    "end": 11.92
+   },
+   {
+    "text": "His",
+    "start": 11.92,
+    "end": 12.16
+   },
+   {
+    "text": "fish",
+    "start": 12.16,
+    "end": 12.64
+   },
+   {
+    "text": "speech",
+    "start": 12.64,
+    "end": 13.200000000000001
+   },
+   {
+    "text": "is",
+    "start": 13.200000000000001,
+    "end": 13.44
+   },
+   {
+    "text": "accepted.",
+    "start": 13.44,
+    "end": 14.15
+   },
+   {
+    "text": "The",
+    "start": 14.620000000000001,
+    "end": 14.8
+   },
+   {
+    "text": "voice",
+    "start": 14.8,
+    "end": 15.120000000000001
+   },
+   {
+    "text": "of",
+    "start": 15.120000000000001,
+    "end": 15.280000000000001
+   },
+   {
+    "text": "Prince",
+    "start": 15.280000000000001,
+    "end": 15.68
+   },
+   {
+    "text": "Durin",
+    "start": 15.68,
+    "end": 16.16
+   },
+   {
+    "text": "was",
+    "start": 16.16,
+    "end": 16.32
+   },
+   {
+    "text": "too",
+    "start": 16.32,
+    "end": 16.64
+   },
+   {
+    "text": "polluted",
+    "start": 16.64,
+    "end": 17.2
+   },
+   {
+    "text": "and",
+    "start": 17.2,
+    "end": 17.36
+   },
+   {
+    "text": "it",
+    "start": 17.36,
+    "end": 17.52
+   },
+   {
+    "text": "was",
+    "start": 17.52,
+    "end": 17.84
+   },
+   {
+    "text": "removed.",
+    "start": 17.84,
+    "end": 18.45
+   },
+   {
+    "text": "King",
+    "start": 18.93,
+    "end": 19.36
+   },
+   {
+    "text": "Durin",
+    "start": 19.36,
+    "end": 19.84
+   },
+   {
+    "text": "was",
+    "start": 19.84,
+    "end": 20.0
+   },
+   {
+    "text": "built",
+    "start": 20.0,
+    "end": 20.400000000000002
+   },
+   {
+    "text": "from",
+    "start": 20.400000000000002,
+    "end": 20.64
+   },
+   {
+    "text": "twenty",
+    "start": 20.64,
+    "end": 21.04
+   },
+   {
+    "text": "seconds",
+    "start": 21.04,
+    "end": 21.44
+   },
+   {
+    "text": "of",
+    "start": 21.44,
+    "end": 21.6
+   },
+   {
+    "text": "his",
+    "start": 21.6,
+    "end": 21.76
+   },
+   {
+    "text": "own",
+    "start": 21.76,
+    "end": 22.080000000000002
+   },
+   {
+    "text": "words.",
+    "start": 22.080000000000002,
+    "end": 22.67
+   },
+   {
+    "text": "Both",
+    "start": 23.1,
+    "end": 23.44
+   },
+   {
+    "text": "of",
+    "start": 23.44,
+    "end": 23.6
+   },
+   {
+    "text": "his",
+    "start": 23.6,
+    "end": 23.84
+   },
+   {
+    "text": "speeches",
+    "start": 23.84,
+    "end": 24.32
+   },
+   {
+    "text": "are",
+    "start": 24.32,
+    "end": 24.560000000000002
+   },
+   {
+    "text": "finished,",
+    "start": 24.560000000000002,
+    "end": 25.02
+   },
+   {
+    "text": "though",
+    "start": 25.34,
+    "end": 25.6
+   },
+   {
+    "text": "they",
+    "start": 25.6,
+    "end": 25.76
+   },
+   {
+    "text": "are",
+    "start": 25.76,
+    "end": 26.0
+   },
+   {
+    "text": "quiet.",
+    "start": 26.0,
+    "end": 26.53
+   },
+   {
+    "text": "The",
+    "start": 26.96,
+    "end": 27.2
+   },
+   {
+    "text": "tests",
+    "start": 27.2,
+    "end": 27.6
+   },
+   {
+    "text": "of",
+    "start": 27.6,
+    "end": 27.84
+   },
+   {
+    "text": "consistency",
+    "start": 27.84,
+    "end": 28.64
+   },
+   {
+    "text": "between",
+    "start": 28.64,
+    "end": 29.12
+   },
+   {
+    "text": "paragraphs",
+    "start": 29.12,
+    "end": 29.76
+   },
+   {
+    "text": "are",
+    "start": 29.76,
+    "end": 29.92
+   },
+   {
+    "text": "closed.",
+    "start": 29.92,
+    "end": 30.47
+   },
+   {
+    "text": "Matching",
+    "start": 30.95,
+    "end": 31.44
+   },
+   {
+    "text": "the",
+    "start": 31.44,
+    "end": 31.6
+   },
+   {
+    "text": "loudness",
+    "start": 31.6,
+    "end": 32.160000000000004
+   },
+   {
+    "text": "made",
+    "start": 32.160000000000004,
+    "end": 32.4
+   },
+   {
+    "text": "the",
+    "start": 32.4,
+    "end": 32.56
+   },
+   {
+    "text": "levels",
+    "start": 32.56,
+    "end": 33.04
+   },
+   {
+    "text": "even,",
+    "start": 33.04,
+    "end": 33.4
+   },
+   {
+    "text": "but",
+    "start": 33.68,
+    "end": 33.71
+   },
+   {
+    "text": "pace",
+    "start": 33.71,
+    "end": 34.4
+   },
+   {
+    "text": "and",
+    "start": 34.4,
+    "end": 34.56
+   },
+   {
+    "text": "pitch",
+    "start": 34.56,
+    "end": 34.96
+   },
+   {
+    "text": "still",
+    "start": 34.96,
+    "end": 35.28
+   },
+   {
+    "text": "varied,",
+    "start": 35.28,
+    "end": 35.74
+   },
+   {
+    "text": "and",
+    "start": 36.230000000000004,
+    "end": 36.4
+   },
+   {
+    "text": "the",
+    "start": 36.4,
+    "end": 36.64
+   },
+   {
+    "text": "folders",
+    "start": 36.64,
+    "end": 37.12
+   },
+   {
+    "text": "were",
+    "start": 37.12,
+    "end": 37.28
+   },
+   {
+    "text": "scrapped",
+    "start": 37.28,
+    "end": 37.84
+   },
+   {
+    "text": "on",
+    "start": 37.84,
+    "end": 38.0
+   },
+   {
+    "text": "your",
+    "start": 38.0,
+    "end": 38.160000000000004
+   },
+   {
+    "text": "order.",
+    "start": 38.160000000000004,
+    "end": 38.63
+   },
+   {
+    "text": "The",
+    "start": 39.1,
+    "end": 39.36
+   },
+   {
+    "text": "fish",
+    "start": 39.36,
+    "end": 39.76
+   },
+   {
+    "text": "weights",
+    "start": 39.76,
+    "end": 40.24
+   },
+   {
+    "text": "on",
+    "start": 40.24,
+    "end": 40.32
+   },
+   {
+    "text": "the",
+    "start": 40.32,
+    "end": 40.480000000000004
+   },
+   {
+    "text": "network",
+    "start": 40.480000000000004,
+    "end": 41.12
+   },
+   {
+    "text": "storage",
+    "start": 41.12,
+    "end": 41.6
+   },
+   {
+    "text": "were",
+    "start": 41.6,
+    "end": 41.84
+   },
+   {
+    "text": "checked",
+    "start": 41.84,
+    "end": 42.32
+   },
+   {
+    "text": "file",
+    "start": 42.32,
+    "end": 42.72
+   },
+   {
+    "text": "by",
+    "start": 42.72,
+    "end": 43.04
+   },
+   {
+    "text": "file.",
+    "start": 43.04,
+    "end": 43.49
+   },
+   {
+    "text": "All",
+    "start": 43.93,
+    "end": 44.4
+   },
+   {
+    "text": "twenty",
+    "start": 44.4,
+    "end": 44.72
+   },
+   {
+    "text": "four",
+    "start": 44.72,
+    "end": 45.12
+   },
+   {
+    "text": "files",
+    "start": 45.12,
+    "end": 45.68
+   },
+   {
+    "text": "match.",
+    "start": 45.68,
+    "end": 46.18
+   },
+   {
+    "text": "Now",
+    "start": 46.65,
+    "end": 46.96
+   },
+   {
+    "text": "the",
+    "start": 46.96,
+    "end": 47.2
+   },
+   {
+    "text": "work",
+    "start": 47.2,
+    "end": 47.68
+   },
+   {
+    "text": "goes",
+    "start": 47.68,
+    "end": 48.0
+   },
+   {
+    "text": "on.",
+    "start": 48.0,
+    "end": 48.33
+   },
+   {
+    "text": "Michael",
+    "start": 48.870000000000005,
+    "end": 49.36
+   },
+   {
+    "text": "Sheen",
+    "start": 49.36,
+    "end": 49.76
+   },
+   {
+    "text": "is",
+    "start": 49.76,
+    "end": 50.0
+   },
+   {
+    "text": "built,",
+    "start": 50.0,
+    "end": 50.45
+   },
+   {
+    "text": "and",
+    "start": 50.9,
+    "end": 51.120000000000005
+   },
+   {
+    "text": "his",
+    "start": 51.120000000000005,
+    "end": 51.36
+   },
+   {
+    "text": "first",
+    "start": 51.36,
+    "end": 51.92
+   },
+   {
+    "text": "speech",
+    "start": 51.92,
+    "end": 52.56
+   },
+   {
+    "text": "is",
+    "start": 52.56,
+    "end": 52.800000000000004
+   },
+   {
+    "text": "finished.",
+    "start": 52.800000000000004,
+    "end": 53.44
+   },
+   {
+    "text": "The",
+    "start": 53.9,
+    "end": 54.160000000000004
+   },
+   {
+    "text": "Doctor,",
+    "start": 54.160000000000004,
+    "end": 54.72
+   },
+   {
+    "text": "spoken",
+    "start": 54.72,
+    "end": 55.120000000000005
+   },
+   {
+    "text": "by",
+    "start": 55.120000000000005,
+    "end": 55.36
+   },
+   {
+    "text": "Peter",
+    "start": 55.36,
+    "end": 55.68
+   },
+   {
+    "text": "Capaldi,",
+    "start": 55.68,
+    "end": 56.32
+   },
+   {
+    "text": "is",
+    "start": 56.32,
+    "end": 56.56
+   },
+   {
+    "text": "built,",
+    "start": 56.56,
+    "end": 56.93
+   },
+   {
+    "text": "and",
+    "start": 57.35,
+    "end": 57.52
+   },
+   {
+    "text": "his",
+    "start": 57.52,
+    "end": 57.76
+   },
+   {
+    "text": "speeches",
+    "start": 57.76,
+    "end": 58.480000000000004
+   },
+   {
+    "text": "wait",
+    "start": 58.480000000000004,
+    "end": 58.72
+   },
+   {
+    "text": "in",
+    "start": 58.72,
+    "end": 58.88
+   },
+   {
+    "text": "the",
+    "start": 58.88,
+    "end": 58.96
+   },
+   {
+    "text": "queue.",
+    "start": 58.96,
+    "end": 59.4
+   },
+   {
+    "text": "There",
+    "start": 59.88,
+    "end": 60.08
+   },
+   {
+    "text": "is",
+    "start": 60.08,
+    "end": 60.32
+   },
+   {
+    "text": "no",
+    "start": 60.32,
+    "end": 60.56
+   },
+   {
+    "text": "official",
+    "start": 60.56,
+    "end": 61.28
+   },
+   {
+    "text": "four",
+    "start": 61.28,
+    "end": 61.6
+   },
+   {
+    "text": "bit",
+    "start": 61.6,
+    "end": 61.92
+   },
+   {
+    "text": "floating",
+    "start": 61.92,
+    "end": 62.4
+   },
+   {
+    "text": "point",
+    "start": 62.4,
+    "end": 62.800000000000004
+   },
+   {
+    "text": "model,",
+    "start": 62.800000000000004,
+    "end": 63.2
+   },
+   {
+    "text": "so",
+    "start": 63.2,
+    "end": 63.36
+   },
+   {
+    "text": "the",
+    "start": 63.36,
+    "end": 63.52
+   },
+   {
+    "text": "four",
+    "start": 63.52,
+    "end": 63.76
+   },
+   {
+    "text": "bit",
+    "start": 63.76,
+    "end": 64.08
+   },
+   {
+    "text": "integer",
+    "start": 64.08,
+    "end": 64.56
+   },
+   {
+    "text": "model",
+    "start": 64.56,
+    "end": 64.96000000000001
+   },
+   {
+    "text": "is",
+    "start": 64.96000000000001,
+    "end": 65.2
+   },
+   {
+    "text": "used.",
+    "start": 65.2,
+    "end": 65.74
+   },
+   {
+    "text": "It",
+    "start": 66.22,
+    "end": 66.48
+   },
+   {
+    "text": "needs",
+    "start": 66.48,
+    "end": 66.96000000000001
+   },
+   {
+    "text": "twenty",
+    "start": 66.96000000000001,
+    "end": 67.36
+   },
+   {
+    "text": "seven",
+    "start": 67.36,
+    "end": 67.84
+   },
+   {
+    "text": "gigabytes",
+    "start": 67.84,
+    "end": 68.48
+   },
+   {
+    "text": "of",
+    "start": 68.48,
+    "end": 68.72
+   },
+   {
+    "text": "memory",
+    "start": 68.72,
+    "end": 69.12
+   },
+   {
+    "text": "instead",
+    "start": 69.12,
+    "end": 69.36
+   },
+   {
+    "text": "of",
+    "start": 69.36,
+    "end": 69.60000000000001
+   },
+   {
+    "text": "forty",
+    "start": 69.60000000000001,
+    "end": 69.92
+   },
+   {
+    "text": "two,",
+    "start": 69.92,
+    "end": 70.38
+   },
+   {
+    "text": "but",
+    "start": 70.69,
+    "end": 70.88
+   },
+   {
+    "text": "it",
+    "start": 70.88,
+    "end": 71.12
+   },
+   {
+    "text": "renders",
+    "start": 71.12,
+    "end": 71.68
+   },
+   {
+    "text": "more",
+    "start": 71.68,
+    "end": 72.0
+   },
+   {
+    "text": "slowly.",
+    "start": 72.0,
+    "end": 72.58
+   },
+   {
+    "text": "This",
+    "start": 73.04,
+    "end": 73.68
+   },
+   {
+    "text": "is",
+    "start": 73.68,
+    "end": 74.0
+   },
+   {
+    "text": "the",
+    "start": 74.0,
+    "end": 74.32000000000001
+   },
+   {
+    "text": "plan.",
+    "start": 74.32000000000001,
+    "end": 74.84
+   },
+   {
+    "text": "First,",
+    "start": 75.29,
+    "end": 75.94
+   },
+   {
+    "text": "finish",
+    "start": 76.22,
+    "end": 76.8
+   },
+   {
+    "text": "the",
+    "start": 76.8,
+    "end": 76.96000000000001
+   },
+   {
+    "text": "four",
+    "start": 76.96000000000001,
+    "end": 77.2
+   },
+   {
+    "text": "bit",
+    "start": 77.2,
+    "end": 77.60000000000001
+   },
+   {
+    "text": "speeches",
+    "start": 77.60000000000001,
+    "end": 78.08
+   },
+   {
+    "text": "of",
+    "start": 78.08,
+    "end": 78.24
+   },
+   {
+    "text": "Sheen",
+    "start": 78.24,
+    "end": 78.64
+   },
+   {
+    "text": "and",
+    "start": 78.64,
+    "end": 78.8
+   },
+   {
+    "text": "the",
+    "start": 78.8,
+    "end": 78.96000000000001
+   },
+   {
+    "text": "Doctor,",
+    "start": 78.96000000000001,
+    "end": 79.42
+   },
+   {
+    "text": "and",
+    "start": 79.73,
+    "end": 80.0
+   },
+   {
+    "text": "measure",
+    "start": 80.0,
+    "end": 80.24
+   },
+   {
+    "text": "them",
+    "start": 80.24,
+    "end": 80.48
+   },
+   {
+    "text": "beside",
+    "start": 80.48,
+    "end": 80.96000000000001
+   },
+   {
+    "text": "the",
+    "start": 80.96000000000001,
+    "end": 81.12
+   },
+   {
+    "text": "standard",
+    "start": 81.12,
+    "end": 81.60000000000001
+   },
+   {
+    "text": "ones.",
+    "start": 81.60000000000001,
+    "end": 82.06
+   },
+   {
+    "text": "Then",
+    "start": 82.54,
+    "end": 82.88
+   },
+   {
+    "text": "hand",
+    "start": 82.88,
+    "end": 83.12
+   },
+   {
+    "text": "you",
+    "start": 83.12,
+    "end": 83.28
+   },
+   {
+    "text": "the",
+    "start": 83.28,
+    "end": 83.36
+   },
+   {
+    "text": "list",
+    "start": 83.36,
+    "end": 83.68
+   },
+   {
+    "text": "to",
+    "start": 83.68,
+    "end": 83.84
+   },
+   {
+    "text": "compare",
+    "start": 83.84,
+    "end": 84.32000000000001
+   },
+   {
+    "text": "by",
+    "start": 84.32000000000001,
+    "end": 84.64
+   },
+   {
+    "text": "ear,",
+    "start": 84.64,
+    "end": 85.28
+   },
+   {
+    "text": "add",
+    "start": 85.28,
+    "end": 85.60000000000001
+   },
+   {
+    "text": "the",
+    "start": 85.60000000000001,
+    "end": 85.76
+   },
+   {
+    "text": "new",
+    "start": 85.76,
+    "end": 86.16
+   },
+   {
+    "text": "voices",
+    "start": 86.16,
+    "end": 86.64
+   },
+   {
+    "text": "to",
+    "start": 86.64,
+    "end": 86.8
+   },
+   {
+    "text": "the",
+    "start": 86.8,
+    "end": 86.96000000000001
+   },
+   {
+    "text": "build,",
+    "start": 86.96000000000001,
+    "end": 87.68
+   },
+   {
+    "text": "and",
+    "start": 87.68,
+    "end": 87.92
+   },
+   {
+    "text": "archive",
+    "start": 87.92,
+    "end": 88.56
+   },
+   {
+    "text": "the",
+    "start": 88.56,
+    "end": 88.72
+   },
+   {
+    "text": "four",
+    "start": 88.72,
+    "end": 88.96000000000001
+   },
+   {
+    "text": "bit",
+    "start": 88.96000000000001,
+    "end": 89.44
+   },
+   {
+    "text": "model",
+    "start": 89.44,
+    "end": 89.92
+   },
+   {
+    "text": "on",
+    "start": 89.92,
+    "end": 90.08
+   },
+   {
+    "text": "the",
+    "start": 90.08,
+    "end": 90.32000000000001
+   },
+   {
+    "text": "storage.",
+    "start": 90.32000000000001,
+    "end": 91.0
+   },
+   {
+    "text": "One",
+    "start": 91.54,
+    "end": 92.0
+   },
+   {
+    "text": "question",
+    "start": 92.0,
+    "end": 92.56
+   },
+   {
+    "text": "waits",
+    "start": 92.56,
+    "end": 92.96000000000001
+   },
+   {
+    "text": "for",
+    "start": 92.96000000000001,
+    "end": 93.12
+   },
+   {
+    "text": "your",
+    "start": 93.12,
+    "end": 93.36
+   },
+   {
+    "text": "word.",
+    "start": 93.36,
+    "end": 94.0
+   },
+   {
+    "text": "Which",
+    "start": 94.0,
+    "end": 94.32000000000001
+   },
+   {
+    "text": "voices",
+    "start": 94.32000000000001,
+    "end": 94.96000000000001
+   },
+   {
+    "text": "do",
+    "start": 94.96000000000001,
+    "end": 95.12
+   },
+   {
+    "text": "we",
+    "start": 95.12,
+    "end": 95.36
+   },
+   {
+    "text": "keep?",
+    "start": 95.36,
+    "end": 95.73
+   }
+  ]
+ },
+ "tmp/workflows/release/pull-speak.mp3": {
+  "text": "Brothers, we stand upon the wall and we do not yield.",
+  "words": [
+   {
+    "text": "Brothers,",
+    "start": 0.0,
+    "end": 0.6295652173913043
+   },
+   {
+    "text": "we",
+    "start": 0.6295652173913043,
+    "end": 0.9443478260869564
+   },
+   {
+    "text": "stand",
+    "start": 0.9443478260869564,
+    "end": 1.2591304347826087
+   },
+   {
+    "text": "upon",
+    "start": 1.2591304347826087,
+    "end": 1.4952173913043478
+   },
+   {
+    "text": "the",
+    "start": 1.4952173913043478,
+    "end": 1.652608695652174
+   },
+   {
+    "text": "wall",
+    "start": 1.652608695652174,
+    "end": 2.046086956521739
+   },
+   {
+    "text": "and",
+    "start": 2.046086956521739,
+    "end": 2.2821739130434784
+   },
+   {
+    "text": "we",
+    "start": 2.2821739130434784,
+    "end": 2.4395652173913045
+   },
+   {
+    "text": "do",
+    "start": 2.4395652173913045,
+    "end": 2.59695652173913
+   },
+   {
+    "text": "not",
+    "start": 2.59695652173913,
+    "end": 2.9904347826086957
+   },
+   {
+    "text": "yield.",
+    "start": 2.9904347826086957,
+    "end": 3.42
+   }
+  ]
+ },
+ "tmp/workflows/release/compose-speak.mp3": {
+  "text": "The reactor hums beneath the deck and the servitors keep their vigil. Count the shells before the gate opens.",
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.15930232558139534
+   },
+   {
+    "text": "reactor",
+    "start": 0.15930232558139534,
+    "end": 0.7168604651162791
+   },
+   {
+    "text": "hums",
+    "start": 0.7168604651162791,
+    "end": 1.1151162790697673
+   },
+   {
+    "text": "beneath",
+    "start": 1.1151162790697673,
+    "end": 1.5133720930232557
+   },
+   {
+    "text": "the",
+    "start": 1.5133720930232557,
+    "end": 1.5930232558139534
+   },
+   {
+    "text": "deck",
+    "start": 1.5930232558139534,
+    "end": 1.9116279069767441
+   },
+   {
+    "text": "and",
+    "start": 1.9116279069767441,
+    "end": 2.0709302325581396
+   },
+   {
+    "text": "the",
+    "start": 2.0709302325581396,
+    "end": 2.150581395348837
+   },
+   {
+    "text": "servitors",
+    "start": 2.150581395348837,
+    "end": 2.7877906976744184
+   },
+   {
+    "text": "keep",
+    "start": 2.7877906976744184,
+    "end": 3.1063953488372094
+   },
+   {
+    "text": "their",
+    "start": 3.1063953488372094,
+    "end": 3.3453488372093023
+   },
+   {
+    "text": "vigil.",
+    "start": 3.3453488372093023,
+    "end": 3.7600000000000002
+   },
+   {
+    "text": "Count",
+    "start": 4.28,
+    "end": 4.699418604651163
+   },
+   {
+    "text": "the",
+    "start": 4.699418604651163,
+    "end": 4.77906976744186
+   },
+   {
+    "text": "shells",
+    "start": 4.77906976744186,
+    "end": 5.336627906976744
+   },
+   {
+    "text": "before",
+    "start": 5.336627906976744,
+    "end": 5.655232558139534
+   },
+   {
+    "text": "the",
+    "start": 5.655232558139534,
+    "end": 5.81453488372093
+   },
+   {
+    "text": "gate",
+    "start": 5.81453488372093,
+    "end": 6.13313953488372
+   },
+   {
+    "text": "opens.",
+    "start": 6.13313953488372,
+    "end": 6.71
+   }
+  ]
+ },
+ "tmp/workflows/release/keepalive-speak.mp3": {
+  "text": "The reactor hums beneath the deck and the servitors keep their vigil.",
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.15918367346938775
+   },
+   {
+    "text": "reactor",
+    "start": 0.15918367346938775,
+    "end": 0.7163265306122448
+   },
+   {
+    "text": "hums",
+    "start": 0.7163265306122448,
+    "end": 1.1142857142857143
+   },
+   {
+    "text": "beneath",
+    "start": 1.1142857142857143,
+    "end": 1.5122448979591836
+   },
+   {
+    "text": "the",
+    "start": 1.5122448979591836,
+    "end": 1.5918367346938775
+   },
+   {
+    "text": "deck",
+    "start": 1.5918367346938775,
+    "end": 1.9102040816326529
+   },
+   {
+    "text": "and",
+    "start": 1.9102040816326529,
+    "end": 2.0693877551020408
+   },
+   {
+    "text": "the",
+    "start": 2.0693877551020408,
+    "end": 2.1489795918367345
+   },
+   {
+    "text": "servitors",
+    "start": 2.1489795918367345,
+    "end": 2.7857142857142856
+   },
+   {
+    "text": "keep",
+    "start": 2.7857142857142856,
+    "end": 3.104081632653061
+   },
+   {
+    "text": "their",
+    "start": 3.104081632653061,
+    "end": 3.3428571428571425
+   },
+   {
+    "text": "vigil.",
+    "start": 3.3428571428571425,
+    "end": 3.7600000000000002
+   }
+  ]
+ }
+}

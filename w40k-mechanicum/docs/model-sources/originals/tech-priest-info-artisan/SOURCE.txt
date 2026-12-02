@@ -1,0 +1,9 @@
+Title: Martian Info-Artisan
+Page URL: https://www.thingiverse.com/thing:3591216
+Author: BloodyLeech (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Martian Info-Artisan - 3591216.zip" (Thingiverse "Download all files", built in the browser without login), unzipped to "Martian Info-Artisan - 3591216/"
+Attribution text: "Martian Info-Artisan" by BloodyLeech (https://www.thingiverse.com/thing:3591216), licensed under CC BY 4.0; includes parts from "Dread Lascannon" by LittleDaimon (https://www.thingiverse.com/thing:1236172, CC BY-NC 4.0), "Wargaming bases: 40mm industrial bases" by don_eldarro (https://www.thingiverse.com/thing:438468, CC BY-NC 4.0), "Long Swordman" by SimonAublet (thing:3542962, CC BY 4.0), "Bryar Pistol" by Hawking (thing:2808134, CC BY 4.0), "Dominion Crusader Thermal Cannon" by Revan7even (thing:3438006, CC BY 4.0), "Agent smith of the warp" by AStupidFace (thing:3525829, CC BY 4.0)
+Notes: LICENCE WARNING: labelled CC BY 4.0, but the remix sources listed on the page include two CC BY-NC 4.0 things (Dread Lascannon; 40mm industrial bases). Treat the effective licence as non-commercial. Fan-made kitbash of Games Workshop IP (Adeptus Mechanicus tech-priest with mechadendrites). Untextured STL.

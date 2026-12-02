@@ -1,4 +1,4 @@
-"""AuK-Flash as a child-process engine over the trial script wip/tts-trial/auk/speak_auk.py.
+"""AuK-Flash as a child-process engine over the trial script resources/tools/auk/speak_auk.py.
 
 The AuK model runs in `.venv-auk` through `service/auk_worker.py`; its interpreter is never the service's.
 The engine hides the process: `load()` starts the worker and waits for its ready line, `speak()` sends one
@@ -17,7 +17,7 @@ from engine import EngineError, LoadReport, voice_names
 ROOT = Path(__file__).resolve().parents[1]
 AUK_PYTHON = ROOT / ".venv-auk/bin/python"
 WORKER = Path(__file__).resolve().with_name("auk_worker.py")
-TRIAL = ROOT / "wip/tts-trial/auk/speak_auk.py"
+TRIAL = ROOT / "resources/tools/auk/speak_auk.py"
 STOP_SECONDS = 10
 
 

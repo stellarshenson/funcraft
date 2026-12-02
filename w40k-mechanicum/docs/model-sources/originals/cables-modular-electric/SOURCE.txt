@@ -1,0 +1,9 @@
+Title: Modular Electric Cables
+Page URL: https://polyhaven.com/a/modular_electric_cables
+Author: Kuutti Siitonen (Poly Haven)
+Licence: Creative Commons CC0 1.0 Universal (Public Domain Dedication)
+Licence link: https://creativecommons.org/publicdomain/zero/1.0/
+Date downloaded: 2026-09-30
+Downloaded files: modular_electric_cables_2k_gltf/ (glTF 2k + .bin + 6 textures from https://api.polyhaven.com/files/modular_electric_cables)
+Attribution text: None required (CC0). Courtesy credit: Poly Haven, "Modular Electric Cables" by Kuutti Siitonen.
+Notes: Kit of 49 cable/conduit/junction-box pieces. PBR textured.

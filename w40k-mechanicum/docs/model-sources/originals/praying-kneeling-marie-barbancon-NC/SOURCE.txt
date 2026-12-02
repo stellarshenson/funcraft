@@ -1,0 +1,9 @@
+Title: Marie de Barbancon-Cany
+Page URL: https://www.thingiverse.com/thing:2737216
+Author: GeoffreyMarchal (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "mariea_Cut_2_repaired.stl" (18,191,584 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Marie de Barbancon-Cany" by GeoffreyMarchal (https://www.thingiverse.com/thing:2737216), licensed under CC BY-NC 4.0
+Notes: Photogrammetry scan of a 1601-1602 tomb statue by Barthélemy Prieur (cast in the Royal Cast Collection, Copenhagen); not GW. Pose: kneeling, hands pressed together in prayer at the chest, head level, ruff collar, long gown trailing behind, a small dog at the back; irregular ground base (about 5 % of the height). Faces +Y as downloaded. 363,830 triangles. Untextured STL.

@@ -1,0 +1,9 @@
+Title: Adeptus Mechanicus Omnissiah shrine (candle holder)
+Page URL: https://www.printables.com/model/1768150-adeptus-mechanicus-omnissiah-shrine-candle-holder
+Author: Ariklus (Printables user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "shrine-stand.stl" (30,184 bytes); "shrine-face.stl" (120,284 bytes); "shrine-face-empty.stl" (1,484 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: "Adeptus Mechanicus Omnissiah shrine (candle holder)" by Ariklus (https://www.printables.com/model/1768150-adeptus-mechanicus-omnissiah-shrine-candle-holder), licensed under CC BY 4.0
+Notes: Fan-made Games Workshop icon (cog-skull plate). Low-poly tea-light holder: a flat face plate with the cut-out cog-skull symbol and a stand, printed flat. 2,966 triangles for stand plus face (low detail). shrine-face-empty.stl is a blank plate (1,484 bytes).

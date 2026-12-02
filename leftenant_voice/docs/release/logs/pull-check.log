@@ -1,0 +1,11 @@
+
+https://docs.docker.com/go/credential-store/
+
+Login Succeeded
+latest: Pulling from konrad.jelen/leftenant-voice-tts
+Digest: sha256:d6c858eb966e8c9f956eef4bbbbe4d2c5e7ccef0c53013408c4052434c87ab15
+Status: Image is up to date for registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:latest
+registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:latest
+pull exit 0
+Removing login credentials for registry.nas.stellars-tech.eu:8443
+repository 3 tags: latest

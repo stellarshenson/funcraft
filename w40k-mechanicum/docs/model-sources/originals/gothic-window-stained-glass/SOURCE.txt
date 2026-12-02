@@ -1,0 +1,9 @@
+Title: Gothic Window
+Page URL: https://www.thingiverse.com/thing:815120
+Author: skimbal (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Gothic Window - 815120.zip" (Thingiverse "Download all files", built in the browser without login), unzipped next to it (also contains a Formlabs .form print file)
+Attribution text: "Gothic Window" by skimbal (https://www.thingiverse.com/thing:815120), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Notes: Pointed-arch tracery window panel, 55k tris. Untextured STL.

@@ -1,0 +1,5 @@
+{
+ "first_state": "error",
+ "error_seconds": 10,
+ "error": "the s2pro engine failed to load: the s2pro model could not be loaded: [Errno -3] Temporary failure in name resolution"
+}

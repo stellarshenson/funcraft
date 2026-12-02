@@ -1,0 +1,9 @@
+Title: Mechanicus Magus
+Page URL: https://www.thingiverse.com/thing:3654492
+Author: Wholan (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Admech_Magus_1.stl" (83,672,434 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Mechanicus Magus" by Wholan (https://www.thingiverse.com/thing:3654492), licensed under CC BY-NC-SA 4.0
+Notes: Fan-made model of Games Workshop IP (Adeptus Mechanicus magos). The description calls it a remix of Onmioji's "Necromancer Lich Lord" (not linked; licence not verified); linked remix sources: Cog Mechanicus (CC BY), Adeptus Mechanicus Emblem (CC BY-SA), 3 1/2" Floppy Disc (CC0), Skitarii Phosphor Blast Pistol Prop (CC BY-NC). Pose: standing, skull face with crown-like head piece, both arms spread out sideways, right hand holds a tall cog-topped staff; long robe to the ground, no base. Faces -Y. 1,672,595 triangles. Only Admech_Magus_1.stl was downloaded; Admech_Magus_1a.stl is the same model scaled up (per the page). Model units are small (about 15.9 tall). Untextured STL.

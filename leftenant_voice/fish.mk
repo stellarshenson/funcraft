@@ -10,12 +10,13 @@ FMODEL := fishaudio/drama-3
 FREV   := 78e5ab79e49aa9a25abe8799eff2c4d73a1c3216
 FTORCH := https://download.pytorch.org/whl/cu128
 FGPU   ?= 1
+VOICES ?= dijkstra vesemir setrakian grimaldus doctor
 LOG    ?= wip/fish/logs/speak-$(VOICE).log
 
 FSNAP  := $(HOME)/.cache/huggingface/hub/models--fishaudio--drama-3/snapshots/$(FREV)
 FNAS   := /mnt/nas-shared/models/fishaudio--drama-3
 
-.PHONY: install speak nas mp3
+.PHONY: install speak nas mp3 refs
 
 # Python 3.12 and torch 2.8.0 for CUDA 12.8 (sm_120) as the repository pins; pyaudio needs apt portaudio19-dev
 install:
@@ -33,6 +34,10 @@ speak:
 	CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=$(FGPU) $(FPY) src/fish/speak_fish.py \
 		--voice $(VOICE) --file $(FILE) --out $(OUT) 2>&1 | tee $(LOG)
 	$(MAKE) -f Makefile mp3
+
+# Fish references in wip/fish/refs, joined from the Ming clips
+refs:
+	.venv-tools/bin/python src/fish/build_refs.py $(VOICES)
 
 # The rule of Makefile: every render under out/ is an MP3
 mp3:

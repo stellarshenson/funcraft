@@ -1,0 +1,9 @@
+Title: Praying Saint
+Page URL: https://www.thingiverse.com/thing:6503404
+Author: the_white_jackal (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Praying_saint_ver_4.stl" (2,300,784 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Praying Saint" by the_white_jackal (https://www.thingiverse.com/thing:6503404), licensed under CC BY-NC-SA 4.0
+Notes: Generic figure made for the board game Deliverance (not GW). Pose: kneeling (sitting on the heels), hands pressed together at the face, head bowed into the hands; rectangular slab base (about 5 % of the height). Faces -Y. 46,014 triangles (below the 50k target). Untextured STL.

@@ -1,0 +1,9 @@
+Title: Servo_Skull
+Page URL: https://www.thingiverse.com/thing:3687524
+Author: Plasmastorm (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: 4 STL files via the per-file "Download" buttons on the Thingiverse files page: Servo_Skull_Basic.stl, Servo_Skull_Cables.stl, Inquisitor_Skull_Basic.stl, Inquisitor_Skull_Cables.stl
+Attribution text: "Servo_Skull" by Plasmastorm (https://www.thingiverse.com/thing:3687524), licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+Notes: NON-COMMERCIAL licence. Downloaded because it is the only detailed, login-free servo-skull found (lens, antenna, cables; 165k-195k tris per variant). Fan-made model of Games Workshop IP. Untextured STL.

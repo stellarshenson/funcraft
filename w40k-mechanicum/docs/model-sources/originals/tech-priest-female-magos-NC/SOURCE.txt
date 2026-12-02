@@ -1,0 +1,9 @@
+Title: Martian Magos with Mammaries
+Page URL: https://www.thingiverse.com/thing:3758493
+Author: BloodyLeech (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Female_Magos_Whole.stl" (128,079,234 bytes); "Grimdark_reading_time.stl" (21,261,884 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Martian Magos with Mammaries" by BloodyLeech (https://www.thingiverse.com/thing:3758493), licensed under CC BY 4.0
+Notes: LICENCE WARNING: labelled CC BY 4.0, but the remix sources listed on the page are Heroic scale skull 28mm (thing:3273007, CC BY-NC), Flying Spirit of the Machine God (thing:3752377, CC BY-NC-SA), Chaos Arachnid 40k leg (thing:3674072, CC BY-NC-SA) and Servo_Skull by Plasmastorm (thing:3687524, CC BY-NC-SA). Treat the effective licence as non-commercial. Fan-made model of Games Workshop IP (female Adeptus Mechanicus magos). Female_Magos_Whole.stl pose: standing, hooded, one hand holds a tall cog staff, other arm raised; mechadendrites with weapons; a servo-skull at her side; round base (about 4 % of the height). Faces -Y. 1,914,926 triangles. Grimdark_reading_time.stl: a hovering servo-skull with cables holding an open book (usable as decor), no base, 339,333 triangles. Untextured STL.

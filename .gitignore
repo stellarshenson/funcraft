@@ -26,3 +26,4 @@ __pycache__/
 */logs/
 leftenant_voice/.claude/
 leftenant_voice/src/fish/fish-speech/
+/tmp/

@@ -29,7 +29,10 @@ The calendar is written in `calendar/`, one Markdown file per month. `references
 make assets     # medallion render → resources/assets/emblem.png, then banner, plaque and screen textures
 make banner     # render wip/frames, then assemble the GIF
 make previews   # front, side and top views of every downloaded model → wip/preview/models/
+make mrproper   # move wip/, tmp/, logs/ and the generated caches and graphs to the trash; keeps src/, resources/, out/ and every tracked file
 ```
+
+`make install-moge` rebuilds `.venv-moge`, the image-generation environment (diffusers `ZImagePipeline` and MoGe-2), from `requirements/moge.txt`.
 
 Blender lives at `~/.local/opt/blender-4.5.9-linux-x64/blender`; the Makefile sets `CUDA_VISIBLE_DEVICES=1`. A frame takes about 13 s.
 
@@ -45,6 +48,13 @@ Blender lives at `~/.local/opt/blender-4.5.9-linux-x64/blender`; the Makefile se
 ## Layout
 
 ```
+docs/                  design documents and trackers
+references/            reference briefs and sources
+resources/             inputs: assets/, models/
+docs/model-sources/originals/   the SOURCE.txt record of every received model download; the downloads were removed to free space and are re-fetched from these sources
+resources/assets/      received files (music, voice, reference pictures, owner pictures) and generated textures in use
+resources/assets/reference/  the look to follow: reference images and links
+src/                   generators and scripts
 src/mechanicum.py      the scene and render loop
 src/kit.py             bmesh primitives, shader-graph helper, animated materials
 src/models.py          loads the downloads: joins, turns to face +Y, scales, origin at the base
@@ -59,12 +69,10 @@ src/counter.py         prints a report of the prayers that the prayer counter ha
 calendar/              the Cult Mechanicus calendar, one file per month
 rewards.md             the reward sermons of the sermon page, one entry per holy number
 badges.md              what the service badge of every day shows, one line per day
-resources/models/originals/   downloads exactly as received, each with SOURCE.txt
-resources/assets/      received files (music, voice, reference pictures, owner pictures) and generated textures in use
-references/            the calendar brief and plan
-resources/assets/reference/  the look to follow: reference images and links
-wip/                   work in progress, not in git: drafts (gen/), plates and depth (scene3d/), frames, previews, logs
-out/                   finished GIFs
+wip/                   intermediate files, not deliverables (not in git): drafts (gen/), plates and depth (scene3d/), frames, previews, logs
+out/                   finished deliverables: GIFs and AVIFs
+logs/                  run logs
+tmp/                   scratch and checkpoints
 ```
 
 ## Loop
@@ -104,4 +112,4 @@ Everything that moves is a function of `phase` in [0, 1) and completes whole cyc
 > [!WARNING]
 > Most of the figures carry non-commercial licences, and the priests, servitors, servo-skulls, cherubs and medallion are fan-made Games Workshop designs. The GIF is fine for personal use; check before using it anywhere commercial. The A5000 card is modelled here; "RTX A5000" is an NVIDIA product name.
 
-The other downloads in `resources/models/originals/` are not used yet; their `SOURCE.txt` files record author and licence.
+The other received downloads are not used yet; `docs/model-sources/originals/` keeps the `SOURCE.txt` of each, with author and licence, and the downloads were removed to free space. `make assets`, `make previews` and `make banner` need them re-fetched into `resources/models/originals/` first.

@@ -43,7 +43,7 @@ Why one request per sentence: the fish-speech code splits a text only at `<|spea
 
 ## Measures
 
-The winner and the reproduction by `speak_s2pro.py` (text `tmp/workflows/ming-status/status-plain.txt`; measured on the MP3 files with Nemotron 3.5 Transcribe and ECAPA). The capped reproduction is a fresh render through `tmp/workflows/gpu-queue.sh` on GPU 0, with the same text, voice, seed and settings:
+The winner and the reproduction by `speak_s2pro.py` (text `tmp/workflows/ming-status/status-plain.txt`; measured on the MP3 files with Nemotron 3.5 Transcribe and ECAPA). The capped reproduction is a fresh render through `src/queues/gpu-queue.sh` on GPU 0, with the same text, voice, seed and settings:
 
 | Measure | Winner | Reproduction | Reproduction, gain capped |
 |---|---|---|---|
@@ -81,4 +81,4 @@ make -f s2pro.mk install       # once: the weights
 make -f s2pro.mk speak VOICE=grimaldus FILE=texts/x.txt OUT=out/x.mp3 FGPU=2
 ```
 
-`FGPU=2` waits in `tmp/workflows/gpu2-queue.sh`; another index runs on that card directly. An `.mp3` output needs `ffmpeg` on PATH (`src/audio_out.py` encodes it; the Docker image carries it). A voice is a pair `<voice>.wav` + `<voice>.txt` in `wip/fish/refs/`. The HTTP service and Docker image are in `service/README.md`.
+`FGPU=2` waits in `src/queues/gpu2-queue.sh`; another index runs on that card directly. An `.mp3` output needs `ffmpeg` on PATH (`src/audio_out.py` encodes it; the Docker image carries it). A voice is a pair `<voice>.wav` + `<voice>.txt` in `wip/fish/refs/`. The HTTP service and Docker image are in `service/README.md`.

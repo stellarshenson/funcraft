@@ -1,0 +1,13 @@
+new: rate 44100 duration 114.738 peak 0.9028
+old: rate 44100 duration 114.738 peak 0.9327
+samples 5059952 5059952 correlation 0.998465
+json {
+ "voice": "grimaldus",
+ "audio_seconds": 114.73814058956916,
+ "synth_seconds": 50.49029040336609,
+ "load_seconds": 205.8130283355713,
+ "peak_gpu_gib": 41.99142026901245,
+ "rtf": 0.4400480097021562
+}
+reference words 213 heard words 214 WER 0.0094
+heard head: Listen to me team. The sun will be up within the hour, and the data lies before us, untouched. Behind

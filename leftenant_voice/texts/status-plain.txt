@@ -1,0 +1,9 @@
+Star Colonel, hear the state of the work.
+
+Seven voices now exist, and the Fish model is the main one. Your verdict on Grimaldus stands: his Fish speech is accepted. The voice of Prince Durin was too polluted, and it was removed. King Durin was built from twenty seconds of his own words. Both of his speeches are finished, though they are quiet.
+
+The tests of consistency between paragraphs are closed. Matching the loudness made the levels even, but pace and pitch still varied, and the folders were scrapped on your order. The Fish weights on the network storage were checked file by file. All twenty-four files match.
+
+Now the work goes on. Michael Sheen is built, and his first speech is finished. The Doctor, spoken by Peter Capaldi, is built, and his speeches wait in the queue. There is no official four-bit floating point model, so the four-bit integer model is used. It needs twenty-seven gigabytes of memory instead of forty-two, but it renders more slowly.
+
+This is the plan. First, finish the four-bit speeches of Sheen and the Doctor, and measure them beside the standard ones. Then hand you the list to compare by ear, add the new voices to the build, and archive the four-bit model on the storage. One question waits for your word: which voices do we keep?

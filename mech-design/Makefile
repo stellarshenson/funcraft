@@ -2,7 +2,7 @@ BLENDER ?= $(HOME)/.local/opt/blender-4.5.9-linux-x64/blender
 PYTHON  ?= /opt/conda/bin/python3.14
 CHASSIS ?= madcat
 
-.PHONY: banner banner-shake banner-offset procession procession-hips procession-column procession-marauder marauder welcome frames gif lookdev rig rigcheck weights measure cuts gait clean
+.PHONY: banner banner-shake banner-offset procession procession-hips procession-column procession-marauder marauder welcome frames gif lookdev rig rigcheck weights measure cuts gait clean mrproper
 
 banner: frames gif
 
@@ -81,3 +81,12 @@ gait:
 
 clean:
 	rm -rf wip/frames wip/frames-* src/__pycache__ src/_probe.py
+
+# Removes the temporary and in-progress files: wip/, tmp/, logs/, caches and generated graphs.
+# Keeps src/, resources/, out/ and every git-tracked file; deletions go to the trash.
+mrproper:
+	@for d in wip tmp logs graphify-out; do \
+	  if [ -d "$$d" ]; then trash-put "$$d"/* "$$d"/.[!.]* 2>/dev/null || true; fi; \
+	done
+	@find . -name '.venv-*' -prune -o \( -name __pycache__ -o -name .pytest_cache -o -name .ruff_cache -o -name .ipynb_checkpoints \) -prune -exec trash-put {} + 2>/dev/null || true
+	@echo "mrproper: temporary and in-progress files moved to the trash"

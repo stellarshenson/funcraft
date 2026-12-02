@@ -21,7 +21,7 @@ VOICES     := dijkstra vesemir setrakian grimaldus doctor
 # Recordings with music or effects under the voice: separated with Demucs before segmenting
 DEMUCS_VOICES := setrakian grimaldus doctor
 
-.PHONY: install install-tools smoke voices speak test test-functional mp3
+.PHONY: install install-tools smoke voices speak test test-functional mp3 mrproper
 
 # Python 3.11 as in the model's Docker image; torch cu128 carries the sm_120 kernels of the RTX PRO 4000
 # flash-attn: prebuilt wheel for torch 2.7, CUDA 12 and Python 3.11; it runs on sm_120 (checked with a real attention call)
@@ -93,3 +93,12 @@ mp3:
 		awk -v a="$$a" -v b="$$b" 'BEGIN { d = a - b; exit !(d < 0.2 && d > -0.2) }' || { echo "length differs: $$wav $$a s, $$mp3 $$b s"; exit 1; }; \
 		trash-put "$$wav" && echo "$$mp3"; \
 	done
+
+# Removes the temporary and in-progress files: wip/, tmp/, logs/, caches and generated graphs.
+# Keeps src/, resources/, out/ and every git-tracked file; deletions go to the trash.
+mrproper:
+	@for d in wip tmp logs graphify-out; do \
+	  if [ -d "$$d" ]; then trash-put "$$d"/* "$$d"/.[!.]* 2>/dev/null || true; fi; \
+	done
+	@find . -name '.venv-*' -prune -o \( -name __pycache__ -o -name .pytest_cache -o -name .ruff_cache -o -name .ipynb_checkpoints \) -prune -exec trash-put {} + 2>/dev/null || true
+	@echo "mrproper: temporary and in-progress files moved to the trash"

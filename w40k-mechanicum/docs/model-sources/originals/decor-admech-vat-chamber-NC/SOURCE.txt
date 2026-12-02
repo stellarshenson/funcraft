@@ -1,0 +1,9 @@
+Title: AdMech Lab: Vat chamber
+Page URL: https://www.thingiverse.com/thing:4228032
+Author: Mangforge (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "ConservationPod_-_Base.stl" (1,039,984 bytes); "ConservationPod_-_BottomCap.stl" (151,084 bytes); "ConservationPod_-_Column_Merged.stl" (27,824,584 bytes); "ConservationPod_-_Cap.stl" (7,150,484 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "AdMech Lab: Vat chamber" by Mangforge (https://www.thingiverse.com/thing:4228032), licensed under CC BY 4.0
+Notes: LICENCE WARNING: labelled CC BY 4.0, but the page lists a remix source "Heroic scale skull 28mm" by BREXIT (thing:3273007, CC BY-NC). Treat the effective licence as non-commercial. The same model appears on Printables as model 257528 by Mangouste (CC BY). Fan-made Games Workshop terrain (Adeptus Mechanicus vat chamber). Open-fronted pod on a square base with cables inside the column and a cog-skull cap; open side faces -Y; the four parts line up when imported together. 723,252 triangles. Untextured STL.

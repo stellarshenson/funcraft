@@ -1,0 +1,56 @@
+# Step 3 fixes - evidence, 2026-11-09 (all commands from /home/lab/workspace/private/funcraft/leftenant_voice)
+
+## DEF-OUTPUT-1-PEAK
+
+Code: src/audio_out.py with_mp3_headroom() scales an MP3's samples to a -1 dBFS peak; the Makefile mp3 rule
+measures each WAV with ffmpeg volumedetect and applies just enough attenuation before libmp3lame.
+
+Repro after the fix:
+  .venv-tools/bin/python -c "import soundfile as sf; print([round(float(abs(sf.read(f)[0]).max()), 4) for f in ['out/trial/status-grimaldus-auk.mp3','out/trial/status-grimaldus-auk-flash.mp3','out/trial/status-grimaldus-define-scottish.mp3']])"
+  -> [0.9228, 0.8977, 0.9156]        (before the fix: [1.0268, 1.0103, 1.0104])
+
+The three delivered MP3s were regenerated from their source WAVs, still in wip/tts-trial/auk/render/ and
+wip/tts-trial/define/, with `PATH=wip/s2pro-service/verify/bin:$PATH make mp3` (no GPU):
+
+  0.9228  97.320 s  out/trial/status-grimaldus-auk.mp3
+  0.8977  97.320 s  out/trial/status-grimaldus-auk-flash.mp3
+  0.9156 100.331 s  out/trial/status-grimaldus-define-scottish.mp3
+
+All 35 MP3s under out/ (excluding .ipynb_checkpoints): max peak 0.9962, none above 1.0 (peaks-after.txt).
+
+write_render on a 0.98 sine -> tmp/workflows/goal-trackers/mp3check/write-render-check.mp3, decoded peak 0.8938
+make mp3 on a 0.98 WAV   -> tmp/workflows/goal-trackers/mp3check/status-grimaldus-auk.mp3, decoded peak 0.9228
+unit test: tests/unit/test_audio_out.py passes in the 31-test suite (fix1-unit.log, fix2-unit.log, fix3-unit.log)
+
+## DEF-DOCKER-2-MP3-STEP
+
+auk.mk's speak target now ends with `$(MAKE) -f Makefile mp3`, as define.mk and fish.mk do.
+
+  make -n -f auk.mk speak MODEL=auk OUT=out/trial/x.wav
+  -> ... .venv-auk/bin/python wip/tts-trial/auk/speak_auk.py --model auk --out out/trial/x.wav 2>&1 | tee ...
+     make -f Makefile mp3
+     <the convert loop of the mp3 rule>
+  (whole output in fix2-auk-dryrun.txt)
+
+The mp3 rule it calls was proven on a real WAV: it converted status-grimaldus-auk.wav (peak 0.98) to an MP3 at
+peak 0.9228, length 97.320 s matching the WAV, and moved the WAV to the trash (mp3check/).
+
+## DEF-OUTPUT-3-FISH-MP3
+
+The Fish render path wrote its MP3 itself through audio_out.write_render, on the queued GPU:
+
+  tmp/workflows/gpu-queue.sh 43000 bash -c '... make -f fish.mk speak VOICE=grimaldus \
+    FILE=texts/fish/inspiring-speech-fish.txt \
+    OUT=out/fish/inspiring-speech-grimaldus-fish-write-render.mp3 \
+    LOG=wip/fish/logs/speak-grimaldus-write-render.log FGPU=$CUDA_VISIBLE_DEVICES'
+  exit 0; "wrote .../inspiring-speech-grimaldus-fish-write-render.mp3"; audio_seconds 114.738, synth 50.5 s,
+  load 205.8 s, peak GPU 41.99 GiB (fix3-fish-render.log)
+
+Measurements of the written MP3:
+  ffprobe: mp3, 44100 Hz, mono, duration 114.782 s (fix3-fish-probe.json)
+  soundfile: 114.738 s, decoded peak 0.9028, equal to the JSON audio_seconds
+  Nemotron 3.5 Transcribe: 214 words heard against 213 reference words, WER 0.0094 (fix3-fish-asr.log,
+  fix3-fish-words.json, fix3-fish-measure.txt)
+  the MP3 and its JSON sidecar share the 03:31 mtime, unlike the delivered pair (MP3 2026-11-07 14:44, JSON
+  2026-11-06 23:17, converted later by make mp3)
+  decoded against the delivered take, correlation 0.9985: the same audio, encoded by write_render

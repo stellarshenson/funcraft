@@ -1,0 +1,80 @@
+01:46:04 gpu-queue: need 20000 MiB for .venv-fish/bin/python tmp/workflows/goal-trackers/engine-run/run_engines.py
+01:46:04 gpu-queue: GPU 0, start .venv-fish/bin/python tmp/workflows/goal-trackers/engine-run/run_engines.py
+{
+ "gpu": "0",
+ "start_to_loaded_s": 46.8,
+ "health_loaded": {
+  "status": "ok",
+  "loaded": true,
+  "engine": "s2pro",
+  "busy": false,
+  "seconds_until_unload": 557
+ },
+ "voices": {
+  "voices": {
+   "s2pro": [
+    "grimaldus"
+   ],
+   "auk-flash": [
+    "grimaldus"
+   ]
+  }
+ },
+ "s2pro_explicit": {
+  "status": 200,
+  "content_type": "audio/mpeg",
+  "bytes": 44413,
+  "seconds": 26.4,
+  "health_after": {
+   "status": "ok",
+   "loaded": true,
+   "engine": "s2pro",
+   "busy": false,
+   "seconds_until_unload": 600
+  }
+ },
+ "auk_flash": {
+  "status": 200,
+  "content_type": "audio/mpeg",
+  "bytes": 39717,
+  "seconds": 65.2,
+  "health_after": {
+   "status": "ok",
+   "loaded": true,
+   "engine": "auk-flash",
+   "busy": false,
+   "seconds_until_unload": 600
+  }
+ },
+ "auk_workers_while_resident": "353709 /home/lab/workspace/private/funcraft/leftenant_voice/.venv-auk/bin/python /home/lab/workspace/private/funcraft/leftenant_voice/service/auk_worker.py --trial /home/lab/workspace/private/funcraft/leftenant_voice/wip/tts-trial/auk/speak_auk.py --voices-dir /home/lab/workspace/private/funcraft/leftenant_voice/service/voices",
+ "default_back_to_s2pro": {
+  "status": 200,
+  "content_type": "audio/mpeg",
+  "bytes": 47804,
+  "seconds": 54.0,
+  "health_after": {
+   "status": "ok",
+   "loaded": true,
+   "engine": "s2pro",
+   "busy": false,
+   "seconds_until_unload": 600
+  }
+ },
+ "auk_workers_after_switch": "",
+ "unknown_engine": {
+  "status": 404,
+  "body": "{\"detail\":\"unknown engine 'nope'; available: ['auk-flash', 's2pro']\"}"
+ },
+ "unknown_voice_on_auk": {
+  "status": 404,
+  "body": "{\"detail\":\"unknown voice 'nobody' for engine auk-flash; available: ['grimaldus']\"}"
+ },
+ "health_final": {
+  "status": "ok",
+  "loaded": true,
+  "engine": "s2pro",
+  "busy": false,
+  "seconds_until_unload": 600
+ },
+ "workers_after_service_stop": ""
+}

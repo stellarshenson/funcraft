@@ -1,0 +1,9 @@
+Title: Omicron-Beta-Lima Guardians of Omnissiah - WH40k
+Page URL: https://www.printables.com/model/1364087-omicron-beta-lima-guardians-of-omnissiah-wh40k
+Author: Vontragg (Printables user)
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "guardiansofomnissiah1.stl" (26,536,484 bytes); "guardiansofomnissiah2.stl" (27,110,284 bytes); "guardiansofomnissiah_back.stl" (20,042,084 bytes); "guardiansofomnissiah_wings.stl" (17,470,084 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: "Omicron-Beta-Lima Guardians of Omnissiah - WH40k" by Vontragg (https://www.printables.com/model/1364087-omicron-beta-lima-guardians-of-omnissiah-wh40k), licensed under CC BY-NC-SA 4.0
+Notes: Fan-made Games Workshop terrain (Adeptus Mechanicus statue pillar). guardiansofomnissiah1.stl: a flat-backed relief pillar with a robed cyborg figure holding a shelf, skulls and a cog-and-aquila motif, faces -Y, 530,728 triangles. The other three files (variant 2, back, wings) were downloaded but not previewed. Untextured STL.

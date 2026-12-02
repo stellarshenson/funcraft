@@ -1,0 +1,9 @@
+Title: Robo-Monk 1
+Page URL: https://www.thingiverse.com/thing:5152763
+Author: Ellie_Valkyrie (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Admech_Techpriest.stl" (19,924,984 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login (browser download)
+Attribution text: "Robo-Monk 1" by Ellie_Valkyrie (https://www.thingiverse.com/thing:5152763), licensed under CC BY-NC-SA 4.0
+Notes: Fan-made model of Games Workshop IP (Adeptus Mechanicus tech-priest; the page calls it "just a fan work"; tag "machine cult"). Pose: standing, gas-mask face, heavy segmented robe, right hand holds a tall flamer-like weapon upright with a flame on top, left hand holds a gun; square base (about 5 % of the height). Faces -Y. Not praying. 398,130 triangles. Untextured STL.

@@ -1,0 +1,9 @@
+Title: Kneeling Knight
+Page URL: https://www.printables.com/model/1579793-kneeling-knight
+Author: Spearman Workshop (Printables user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "kneeling_knight.stl" (35,633,434 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: "Kneeling Knight" by Spearman Workshop (https://www.printables.com/model/1579793-kneeling-knight), licensed under CC BY 4.0
+Notes: Generic medieval knight (not GW). Pose: kneeling on one knee, both hands resting on the pommel of a sword planted in front, helmeted head bowed onto the hands, fur mantle, no base. Faces -Y. 712,667 triangles. The page image shows two figures; the single file holds only the armoured knight. Model units are small (about 1.84 tall). Untextured STL.

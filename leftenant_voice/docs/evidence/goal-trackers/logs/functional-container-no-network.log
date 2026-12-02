@@ -1,0 +1,31 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+s2pro: downloading fishaudio/s2-pro revision 1de9996b6be38b745688de084d87a5633f714e4e from Hugging Face
+the default engine failed to load: the s2pro model could not be loaded: [Errno -3] Temporary failure in name resolution
+INFO:     127.0.0.1:45556 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45570 - "POST /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45572 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45582 - "GET /health HTTP/1.1" 200 OK
+s2pro: downloading fishaudio/s2-pro revision 1de9996b6be38b745688de084d87a5633f714e4e from Hugging Face
+INFO:     127.0.0.1:45588 - "POST /speak HTTP/1.1" 500 Internal Server Error
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)

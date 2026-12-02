@@ -1,0 +1,9 @@
+Title: Geforce RTX 3060 & 3070
+Page URL: https://www.thingiverse.com/thing:4889698
+Author: printiks (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Geforce RTX 3060 & 3070 - 4889698.zip" (Thingiverse "Download all files", built in the browser without login), unzipped next to it
+Attribution text: "Geforce RTX 3060 & 3070" by printiks (https://www.thingiverse.com/thing:4889698), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Notes: Printable kit: Body1, Left/Right shroud, LeftM/rightM hubs, and separate Left_Fan / Right_Fan meshes (~101k tris each), so the fans can be rotated independently. NVIDIA trademarks apply to the design. Untextured STL.

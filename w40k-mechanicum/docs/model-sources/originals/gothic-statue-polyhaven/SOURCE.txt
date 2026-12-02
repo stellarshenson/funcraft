@@ -1,0 +1,9 @@
+Title: Gothic Statue
+Page URL: https://polyhaven.com/a/gothic_statue
+Author: Benny Weimer (Poly Haven)
+Licence: Creative Commons CC0 1.0 Universal (Public Domain Dedication)
+Licence link: https://creativecommons.org/publicdomain/zero/1.0/
+Date downloaded: 2026-09-30
+Downloaded files: gothic_statue_2k_gltf/ (glTF 2k + .bin + 3 textures from https://api.polyhaven.com/files/gothic_statue)
+Attribution text: None required (CC0). Courtesy credit: Poly Haven, "Gothic Statue" by Benny Weimer.
+Notes: Robed, veiled statue holding a book and chains. PBR textured. Decoration for the gothic set.

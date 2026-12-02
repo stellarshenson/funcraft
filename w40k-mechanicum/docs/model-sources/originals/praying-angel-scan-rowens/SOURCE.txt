@@ -1,0 +1,9 @@
+Title: Praying Angel
+Page URL: https://www.thingiverse.com/thing:264114
+Author: ROwens (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "My_Scan_14.stl" (3,465,684 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login (browser download)
+Attribution text: "Praying Angel" by ROwens (https://www.thingiverse.com/thing:264114), licensed under CC BY 4.0
+Notes: MakerBot Digitizer scan of a small praying angel figurine; not GW. Pose: kneeling girl or angel (no wings visible in the scan), hands clasped under the chin, head bowed; small rock base (about 10 % of the height). Faces -Y. Low detail with a few floating scan fragments; 69,312 triangles. The page's "ScanFinal.stl" is 84 bytes and was not downloaded. Untextured STL.

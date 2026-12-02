@@ -1,0 +1,16 @@
+test -n "auk"
+mkdir -p out/trial/ wip/logs/
+.venv-auk/bin/python wip/tts-trial/auk/speak_auk.py --model auk --out out/trial/x.wav  2>&1 | tee wip/logs/tts-trial-auk-speak.log
+make -f Makefile mp3
+make[1]: Entering directory '/home/lab/workspace/private/funcraft/leftenant_voice'
+find out -name '*.wav' -not -path '*/.ipynb_checkpoints/*' | while IFS= read -r wav; do \
+	peak=$(ffmpeg -nostdin -i "$wav" -af volumedetect -f null - 2>&1 | awk -F': ' '/max_volume/ {print $2+0; exit}'); \
+	gain=$(awk -v p="$peak" -v t="-1" 'BEGIN { g = t - p; if (g > 0) g = 0; printf "%.2f", g }'); \
+	mp3="${wav%.wav}.mp3"; \
+	ffmpeg -nostdin -loglevel error -y -i "$wav" -af "volume=${gain}dB" -codec:a libmp3lame -q:a 2 "$mp3" || exit 1; \
+	a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$wav"); \
+	b=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$mp3"); \
+	awk -v a="$a" -v b="$b" 'BEGIN { d = a - b; exit !(d < 0.2 && d > -0.2) }' || { echo "length differs: $wav $a s, $mp3 $b s"; exit 1; }; \
+	trash-put "$wav" && echo "$mp3"; \
+done
+make[1]: Leaving directory '/home/lab/workspace/private/funcraft/leftenant_voice'

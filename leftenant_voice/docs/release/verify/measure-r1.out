@@ -1,0 +1,101 @@
+{
+ "winner": {
+  "duration_s": 95.62,
+  "rate": 44100,
+  "peak": 0.7535,
+  "n_sentences": 19,
+  "paragraph_range_db": {
+   "1": 0.0,
+   "2": 0.39,
+   "3": 0.43,
+   "4": 0.39,
+   "5": 0.31
+  },
+  "worst_paragraph_range_db": 0.43,
+  "file_range_db": 0.57,
+  "wer": 0.0,
+  "heard": "Star Colonel, hear the state of the work. Seven voices now exist, and the fish model is the main one. Your verdict on Grimaldus stands, his fish speech is accepted. The voice of Prince Durin was too polluted, and it was removed. King Durin was built from twenty seconds of his own words. Both of his speeches are finished, though they are quiet. The tests of consistency between paragraphs are closed. Matching the loudness made the levels even, but pace and pitch still varied, and the folders were scrapped on your order. The fish weights on the network storage were checked file by file. All twenty four files match. Now the work goes on. Michael Sheen is built, and his first speech is finished. The Doctor, spoken by Peter Capaldi, is built, and his speeches wait in the queue. There is no official four bit floating point model, so the four bit integer model is used. It needs twenty seven gigabytes of memory instead of forty two, but it renders more slowly. This is the plan. First finish the four bit speeches of Sheen and the Doctor, and measure them beside the standard ones. Then hand you the list to compare by ear, add the new voices to the build, and archive the four bit model on the storage. One question waits for your word, which voices do we keep?",
+  "longest_gap_in_paragraph_s": 1.29,
+  "quietest_sentence": {
+   "paragraph": 1,
+   "sentence": "star colonel hear the state of the work",
+   "start_s": 0.0,
+   "end_s": 3.28,
+   "voiced_db": -20.8
+  },
+  "quietest_floor_p10_db": -49.08,
+  "quietest_floor_p5_db": -62.71,
+  "similarity": {
+   "dijkstra": 0.355,
+   "doctor": -0.06,
+   "grimaldus": 0.782,
+   "kingdurin": 0.076,
+   "setrakian": 0.069,
+   "sheen": 0.052,
+   "vesemir": 0.263
+  },
+  "own_highest": true,
+  "next_voice": "dijkstra"
+ },
+ "repro": {
+  "duration_s": 95.76,
+  "rate": 44100,
+  "peak": 0.8367,
+  "n_sentences": 19,
+  "paragraph_range_db": {
+   "1": 0.0,
+   "2": 1.32,
+   "3": 0.09,
+   "4": 0.15,
+   "5": 0.09
+  },
+  "worst_paragraph_range_db": 1.32,
+  "file_range_db": 1.8,
+  "wer": 0.0043,
+  "heard": "Star Colonel, hear the state of the work. Seven voices now exist, and the fish model is the main one. Your verdict on Grimaldi stands. His fish speech is accepted. The voice of Prince Durin was too polluted and it was removed. King Durin was built from twenty seconds of his own words. Both of his speeches are finished, though they are quiet. The tests of consistency between paragraphs are closed. Matching the loudness made the levels even, but pace and pitch still varied, and the folders were scrapped on your order. The fish weights on the network storage were checked file by file. All twenty four files match. Now the work goes on. Michael Sheen is built, and his first speech is finished. The Doctor, spoken by Peter Capaldi, is built, and his speeches wait in the queue. There is no official four bit floating point model, so the four bit integer model is used. It needs twenty seven gigabytes of memory instead of forty two, but it renders more slowly. This is the plan. First, finish the four bit speeches of Sheen and the Doctor, and measure them beside the standard ones. Then hand you the list to compare by ear, add the new voices to the build, and archive the four bit model on the storage. One question waits for your word. Which voices do we keep?",
+  "longest_gap_in_paragraph_s": 0.54,
+  "quietest_sentence": {
+   "paragraph": 2,
+   "sentence": "both of his speeches are finished though they are quiet",
+   "start_s": 23.1,
+   "end_s": 26.53,
+   "voiced_db": -23.2
+  },
+  "quietest_floor_p10_db": -57.52,
+  "quietest_floor_p5_db": -63.85,
+  "similarity": {
+   "dijkstra": 0.375,
+   "doctor": -0.042,
+   "grimaldus": 0.778,
+   "kingdurin": 0.08,
+   "setrakian": 0.096,
+   "sheen": 0.096,
+   "vesemir": 0.258
+  },
+  "own_highest": true,
+  "next_voice": "dijkstra"
+ },
+ "service": {
+  "tmp/workflows/release/pull-speak.mp3": {
+   "duration_s": 3.62,
+   "rate": 44100,
+   "peak": 0.6748,
+   "wer_vs_reference": 0.0,
+   "heard": "Brothers, we stand upon the wall and we do not yield."
+  },
+  "tmp/workflows/release/compose-speak.mp3": {
+   "duration_s": 6.86,
+   "rate": 44100,
+   "peak": 0.5847,
+   "wer_vs_reference": 0.0,
+   "heard": "The reactor hums beneath the deck and the servitors keep their vigil. Count the shells before the gate opens."
+  },
+  "tmp/workflows/release/keepalive-speak.mp3": {
+   "duration_s": 3.9,
+   "rate": 44100,
+   "peak": 0.4475,
+   "wer_vs_reference": 0.0,
+   "heard": "The reactor hums beneath the deck and the servitors keep their vigil."
+  }
+ }
+}

@@ -1,0 +1,6 @@
+docker tag registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice/s2pro-tts:0.2.0 registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice/s2pro-tts:latest
+D=$(mktemp -d); trap 'rm -rf "$D"' EXIT; \
+jupyterlab-passkey vault get gitlab/api | DOCKER_CONFIG=$D docker login registry.nas.stellars-tech.eu:8443 -u konrad.jelen --password-stdin && \
+DOCKER_CONFIG=$D docker push registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice/s2pro-tts:0.2.0 && \
+DOCKER_CONFIG=$D docker push registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice/s2pro-tts:latest && \
+DOCKER_CONFIG=$D docker logout registry.nas.stellars-tech.eu:8443

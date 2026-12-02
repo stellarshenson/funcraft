@@ -46,22 +46,27 @@ in their frames folder for this comparison; the GIF leaves it out.
 ## Layout
 
 ```
-src/                  generators and the rig
-src/procession/       banners 07 to 10: backdrop, ground, livery, embers, chimney smoke, walk, hips, arms, cloth banners, scene
-src/queues/           queue scripts of long renders
-src/marauder.py       the fourth chassis: assembles the Marauder from its kit and enters it into the tables of the others
+docs/                 design documents and trackers
+references/           reference briefs and sources
+resources/            inputs: assets/, models/
 resources/models/     the three chassis, renamed; marauder.stl and marauder.json, written by src/marauder.py
-resources/models/marauder/    the Marauder kit as supplied (a zip archive) and its 19 parts unpacked (parts/)
-resources/models/originals/   the files exactly as supplied
+resources/models/marauder/    the Marauder kit as supplied and its 19 parts unpacked (parts/)
 resources/models/rigged/      painted and rigged Blender scenes, one per chassis
 resources/assets/     the Stellars Tech logo, the glyph of the sigil and the two badges of the welcome page, the pictures of the cloth banners
 resources/assets/reference/web/  the Machina Opus picture (Lexicanum) with its SOURCE.txt
 resources/assets/fonts/          Orbitron, the font of the title of the welcome page (SIL Open Font License 1.1)
+src/                  generators and scripts
+src/procession/       banners 07 to 10: backdrop, ground, livery, embers, chimney smoke, walk, hips, arms, cloth banners, scene
+src/queues/           queue scripts of long renders
+src/marauder.py       the fourth chassis: assembles the Marauder from its kit and enters it into the tables of the others
+wip/                  intermediate files, not deliverables
 wip/preview/          measurement sheets and cut checks - not deliverables
 wip/frames/           intermediate PNG frames
 wip/procession/       banners 07 to 10: ground piece, plate charts, ornament atlases, chimney smoke
 wip/logs/             render logs
-out/                  finished animations
+out/                  finished deliverables
+logs/                 run logs
+tmp/                  scratch and checkpoints
 ```
 
 ## Running it
@@ -87,6 +92,7 @@ make weights       # colour each part by the bone that owns it
 make measure       # orthographic grids, for reading joint heights
 make cuts          # the earlier cut-mesh rig: part-coloured cut check
 make gait          # the earlier cut-mesh rig: five-phase walk strip
+make mrproper      # move wip/, tmp/, logs/ and the generated caches and graphs to the trash; keeps src/, resources/, out/ and every tracked file
 ```
 
 The 2D and procedural-3D banners need no Blender:

@@ -1,0 +1,9 @@
+Title: Wooden Candlestick
+Page URL: https://polyhaven.com/a/wooden_candlestick
+Author: Josh Dean (Poly Haven)
+Licence: Creative Commons CC0 1.0 Universal (Public Domain Dedication)
+Licence link: https://creativecommons.org/publicdomain/zero/1.0/
+Date downloaded: 2026-09-30
+Downloaded files: wooden_candlestick_2k_gltf/ (glTF 2k + .bin + 3 textures from https://api.polyhaven.com/files/wooden_candlestick)
+Attribution text: None required (CC0). Courtesy credit: Poly Haven, "Wooden Candlestick" by Josh Dean.
+Notes: Single candle in a wooden holder. PBR textured.

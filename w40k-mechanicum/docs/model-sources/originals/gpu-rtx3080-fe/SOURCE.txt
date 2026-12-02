@@ -1,0 +1,9 @@
+Title: RTX 3080 Founder's Edition
+Page URL: https://www.thingiverse.com/thing:4590289
+Author: deckar01 (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "RTX 3080 Founder's Edition - 4590289.zip" (Thingiverse "Download all files", built in the browser without login), unzipped next to it
+Attribution text: "RTX 3080 Founder's Edition" by deckar01 (https://www.thingiverse.com/thing:4590289), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Notes: Single solid mesh (fans are not separate objects). Modelled in Fusion 360; units appear to be inches (11.18 x 3.85 x 1.61). NVIDIA product design and "GEFORCE RTX" lettering are third-party trademarks. Untextured STL.

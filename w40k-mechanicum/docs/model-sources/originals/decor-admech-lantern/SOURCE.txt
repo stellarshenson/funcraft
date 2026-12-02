@@ -1,0 +1,9 @@
+Title: Admech inspired lantern
+Page URL: https://www.thingiverse.com/thing:6733631
+Author: Chemieju (Thingiverse user)
+Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "side.stl" (7,578,184 bytes); "roof.stl" (4,098,884 bytes); "ring.stl" (2,679,484 bytes); "bottom.stl" (2,933,984 bytes); "windowsheet.pdf" (1,525,259 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Admech inspired lantern" by Chemieju (https://www.thingiverse.com/thing:6733631), licensed under CC BY-SA 4.0
+Notes: Fan-made in the Adeptus Mechanicus style (gothic lantern with cog-skull window). Parts are laid out for printing, not assembled: bottom, ring, roof and one flat side panel (the side is printed several times). 345,804 triangles for the four STL files. windowsheet.pdf is the printable window sheet from the page. Untextured STL.

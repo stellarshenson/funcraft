@@ -1,0 +1,15 @@
+python3 -m pytest tests/functional/test_browser.py -q -x
+/opt/conda/lib/python3.14/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                                                [100%][0m
+[32m[32m[1m10 passed[0m[32m in 10.23s[0m[0m
+PYTHONPATH=service:src/fish:src src/queues/gpu-queue.sh 20000 .venv-fish/bin/python -m pytest \
+  tests/functional/test_native.py tests/functional/test_webapp.py tests/functional/test_container.py \
+  tests/functional/test_leftover.py -q -x
+22:31:25 gpu-queue: need 20000 MiB for .venv-fish/bin/python -m pytest tests/functional/test_native.py tests/functional/test_webapp.py tests/functional/test_container.py tests/functional/test_leftover.py -q -x
+22:31:25 gpu-queue: GPU 1, start .venv-fish/bin/python -m pytest tests/functional/test_native.py tests/functional/test_webapp.py tests/functional/test_container.py tests/functional/test_leftover.py -q -x
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                                [100%][0m
+[32m[32m[1m18 passed[0m, [33m8 skipped[0m[32m in 373.85s (0:06:13)[0m[0m
+FUNCTIONAL_EXIT=0

@@ -1,0 +1,1 @@
+- 2026-12-02T21:29:57Z @kj acc-crit-funcraft.md 653d952d sha256:038aabe764149ac12b866ea1b5c9bdd57b409ec640851811ce9edff9a0259018: initial tracker creation for the cleanup campaign

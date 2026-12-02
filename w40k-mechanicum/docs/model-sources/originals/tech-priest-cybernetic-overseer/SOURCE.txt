@@ -1,0 +1,9 @@
+Title: Cybernetic Overseer Miniature - Tech-Priest / Mecha-Skull 3D Print STL
+Page URL: https://www.printables.com/model/1469995-cybernetic-overseer-miniature-tech-priest-mecha-sk
+Author: SpaceForge (Printables user)
+Licence: Creative Commons - Public Domain (as labelled on Printables; the Printables API abbreviation is CC0)
+Licence link: https://creativecommons.org/publicdomain/zero/1.0/
+Date downloaded: 2026-09-30
+Downloaded files: "tech-priest.stl" (25,960,284 bytes); "base.stl" (251,184 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: None required (CC0). Courtesy credit: "Cybernetic Overseer Miniature" by SpaceForge on Printables.
+Notes: Tech-priest in the Games Workshop style under a generic name (fan-made). Pose: hovering hooded cyborg with gas mask, body leaning forward, mechadendrite tentacles in place of legs, supported on a post; separate round base (base plus post about 15 % of the height). Faces diagonally between -Y and +X. 524,226 triangles for both files together. Untextured STL.

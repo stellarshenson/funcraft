@@ -1,9 +1,9 @@
 # AuK and AuK-Flash (Tencent, 1.5B) zero-shot cloning trial. Usage:
 #   make -f auk.mk install
-#   make -f auk.mk speak MODEL=auk OUT=out/trial/status-grimaldus-auk.wav     (MODEL: auk or auk-flash; run through gpu2-queue.sh)
+#   make -f auk.mk speak MODEL=auk OUT=out/trial/status-grimaldus-auk.wav     (MODEL: auk or auk-flash; run through src/queues/gpu2-queue.sh)
 AVENV  := .venv-auk
 APY    := $(AVENV)/bin/python
-AWORK  := wip/tts-trial/auk
+AWORK  := resources/tools/auk
 ACODE  := $(AWORK)/AuK
 AREPO  := https://github.com/Tencent-Hunyuan/AuK
 ACODEREV := 0d40366b1039e37c6cad008ab4713f6ad6d954b7
@@ -27,7 +27,7 @@ install:
 	$(AVENV)/bin/hf download tencent/AuK-Flash --revision $(FLASH_REV)
 	$(AVENV)/bin/hf download Qwen/Qwen2.5-Omni-3B --revision $(QWEN_REV)
 
-# Needs MODEL (auk or auk-flash); the GPU is chosen by the caller (gpu2-queue.sh)
+# Needs MODEL (auk or auk-flash); the GPU is chosen by the caller (src/queues/gpu2-queue.sh)
 speak:
 	test -n "$(MODEL)"
 	mkdir -p $(dir $(OUT)) $(dir $(LOG))

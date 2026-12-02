@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "checkpoint": "repair-r0 complete: both verify-r0 defects reproduced, their evidence lines corrected through pm-tools, pm-tools check docs --strict reports 0 errors and 0 warnings, make test 31 passed in 19.12 s",
+  "summary": "ACC-OUTPUT-26-MP3-ONLY: evidence said 34 MP3s, out/ holds 35 and fixes-evidence.txt says 35 - edited to 35. ACC-DOCKER-34-EARLY-HEALTH: evidence cited engine-run/result.json for the early /health loaded false record, which that file does not hold - edited to cite logs/goal-trackers-container-check-final.log line 1 and the unit test's 200 assertion. Reproduction: find out -name '*.mp3' -not -path '*/.ipynb_checkpoints/*' | wc -l prints 35; grep -c 'loaded.*false' engine-run/result.json prints 0; grep -n 'early /health after 11 s' logs/goal-trackers-container-check-final.log prints line 1. No source, test or config file changed.",
+  "artifacts": [
+    "/home/lab/workspace/private/funcraft/leftenant_voice/docs/acc-crit-leftenant-voice.md",
+    "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/repair-r0.json",
+    "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/repair-unit.log",
+    "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/logs/goal-trackers-container-check-final.log",
+    "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/fixes-evidence.txt",
+    "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/verify-r0.json"
+  ],
+  "error": ""
+}

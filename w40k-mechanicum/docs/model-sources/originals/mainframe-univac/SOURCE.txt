@@ -1,0 +1,9 @@
+Title: UNIVAC Mainframe Computer
+Page URL: https://www.thingiverse.com/thing:5448349
+Author: krypted (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "UNIVAC Mainframe Computer - 5448349.zip" (Thingiverse "Download all files", built in the browser without login), unzipped next to it (computer1.blend, computer2.blend, computer2.stl)
+Attribution text: "UNIVAC Mainframe Computer" by krypted (https://www.thingiverse.com/thing:5448349), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Notes: Room-scale UNIVAC I layout: main cabinet bank, tape-reel units, console, typewriters. Source .blend files included (computer2.blend: 11 objects, no materials). ~140k tris, geometry is fairly blocky.

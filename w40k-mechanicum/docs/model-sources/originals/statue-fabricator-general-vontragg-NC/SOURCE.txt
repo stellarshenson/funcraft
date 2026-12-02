@@ -1,0 +1,9 @@
+Title: Fabricator General VonTragg - WH40k
+Page URL: https://www.thingiverse.com/thing:7092513
+Author: Vontragg (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "VonTragg_Statue_no_Weapon.stl" (25,337,884 bytes); "VonTragg_Statue_Axe.stl" (48,917,984 bytes); "VonTragg_Statue_back.stl" (2,688,084 bytes) - VonTragg_Statue_no_Weapon.stl and VonTragg_Statue_Axe.stl: Thingiverse per-file "Download" button clicked in headless Chrome without login (browser download); VonTragg_Statue_back.stl: Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Fabricator General VonTragg - WH40k" by Vontragg (https://www.thingiverse.com/thing:7092513), licensed under CC BY-NC-SA 4.0
+Notes: Remix sources: Power Weapons_2_Weapon Heads: Mechanicus Axe (CC BY-NC), Fancy Power Sword (CC BY-NC-SA), Domina Adeptus Mechanicus Skitarii TechPriest Mechanicum (CC BY-NC-SA). Fan-made model of Games Workshop IP (Adeptus Mechanicus Fabricator General statue). Pose: standing hooded tech-priest statue with mechadendrite face tentacles, one hand at the chest holding an object, the other hand at the side, "Scientia Potentia" banner down the robe, robe hem spreads on the ground (no separate base). Faces -Y. The front pieces are flat-backed wall reliefs; VonTragg_Statue_back.stl lines up behind VonTragg_Statue_no_Weapon.stl at import and completes the figure. Triangles: no weapon 506,756; axe version 978,358; back 53,760. Untextured STL.

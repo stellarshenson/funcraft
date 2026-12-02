@@ -23,6 +23,8 @@ The folder is self-contained. Nothing outside it is referenced except `uv`, a Py
 | `make voices` | builds the clean segments and reference clips of the five voices from the recordings in `resources/assets/`; the table of voices and recordings is at the top of the `Makefile` (see Voices) |
 | `make mp3` | converts every WAV left under `out/` (`MP3DIR=<folder>` narrows it) to MP3 with `ffmpeg -q:a 2`, checks that the lengths agree within 0.2 s and moves the WAV to the trash; the `speak` targets run it at their end |
 | `make speak VOICE=<name> TEXT="<text>" OUT=<path>` | speaks the text in the voice (`dijkstra`, `vesemir`, `setrakian`, `grimaldus` or `doctor`) and writes one MP3 at 44.1 kHz (a `.wav` name under `out/` is written as the `.mp3` of the same name); `FILE=<path>` replaces `TEXT=` to read the text from a file; relative paths are taken from the folder `make` runs in; `EMOTION=`, `SPEED=`, `PITCH=`, `VOLUME=` add whole-text controls (see Controls) |
+| `make mrproper` | moves `wip/`, `tmp/`, `logs/` and the generated graphs to the trash and prunes Python and notebook caches outside the virtual environments; keeps `src/`, `resources/`, `out/` and every git-tracked file |
+| `make -f fish.mk refs` | builds `wip/fish/refs` from the Ming clips (`VOICES=` picks the voices); needs `make voices` and `make install-tools` first |
 
 ## Speaking
 
@@ -75,12 +77,16 @@ The winning voice of the TTS trial is Fish Audio S2 Pro cloning `grimaldus`: `ma
 ## Layout
 
 ```
-src/          scripts
+docs/         design documents and trackers
+references/   reference briefs and sources
+resources/    inputs: assets/ the recordings, models/ the model code, voices/ the reference clips (not in git)
+src/          generators and scripts
+tests/        unit and functional tests
+wip/          intermediate files, not deliverables (not in git)
+out/          finished deliverables: audio (not in git)
+logs/         run logs
+tmp/          scratch and checkpoints
 texts/        texts to speak
-in/           files as received (not in git)
-resources/    assets/ the recordings, models/ the model code, voices/ the reference clips (not in git)
-wip/          intermediate files and logs (not in git)
-out/          finished audio (not in git)
 ```
 
 The recordings are game audio of real voice actors. They, every clip cut from them and every cloned output stay on this workstation. Audio files are ignored by git in every folder.

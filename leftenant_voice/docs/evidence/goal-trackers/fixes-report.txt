@@ -1,0 +1,114 @@
+
+# ✅  ACCEPTANCE CRITERIA - docs/acc-crit-leftenant-voice.md
+
+8 open / 35 closed / 0 rejected across 7 categories
+
+## 📊  SUMMARY
+
+| Category | Open | Done | Rejected | Total |
+|---|--:|--:|--:|--:|
+| Engine `ENGINE` | 0 | 10 | 0 | 10 |
+| Renderer `RENDER` | 0 | 5 | 0 | 5 |
+| Service `SERVE` | 1 | 9 | 0 | 10 |
+| Output `OUTPUT` | 1 | 2 | 0 | 3 |
+| Docker `DOCKER` | 3 | 5 | 0 | 8 |
+| Registry `IMAGE` | 3 | 0 | 0 | 3 |
+| Tests `TESTS` | 0 | 4 | 0 | 4 |
+| **Total** | 8 | 35 | 0 | 43 |
+
+**Open by importance**
+
+| Category | CRITICAL | HIGH | MEDIUM | LOW | Open |
+|---|--:|--:|--:|--:|--:|
+| Engine `ENGINE` | 0 | 0 | 0 | 0 | 0 |
+| Renderer `RENDER` | 0 | 0 | 0 | 0 | 0 |
+| Service `SERVE` | 0 | 1 | 0 | 0 | 1 |
+| Output `OUTPUT` | 0 | 1 | 0 | 0 | 1 |
+| Docker `DOCKER` | 0 | 3 | 0 | 0 | 3 |
+| Registry `IMAGE` | 0 | 3 | 0 | 0 | 3 |
+| Tests `TESTS` | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 0 | 8 | 0 | 0 | 8 |
+
+## 📁  CATEGORIES
+
+| Code | Category | Description |
+|------|----------|-------------|
+| `ENGINE` | Engine | The plug-in layer and the models it serves: one interface, a... |
+| `RENDER` | Renderer | The S2 Pro renderer: make -f s2pro.mk speak and the numbers it must keep |
+| `SERVE` | Service | The HTTP API: POST /speak, GET /health, GET /voices, errors,... |
+| `OUTPUT` | Output | MP3 files and levels: every render an MP3, no decode above full... |
+| `DOCKER` | Docker | The image, its compose stack and the make targets that build, run... |
+| `IMAGE` | Registry | The NAS GitLab registry: tag, push and pull-back of the service image |
+| `TESTS` | Tests | The unit and functional suites: how they run, what they cover and... |
+
+## 📌  ITEMS
+
+### Service `SERVE`
+
+| Id | Title | Description | Importance | Tests |
+|----|-------|-------------|------------|-------|
+| `ACC-SERVE-25-WER` | Service MP3 word error rate at most 2 % | every service MP3 is transcribed by Nemotron and measures at most 2 % word error rate | HIGH | FUNCTIONAL |
+
+### Output `OUTPUT`
+
+| Id | Title | Description | Importance | Tests |
+|----|-------|-------------|------------|-------|
+| `ACC-OUTPUT-28-SERVICE-FILE` | Service MP3 plays and transcribes | the service's MP3 is an MP3 stream in ffprobe and transcribes back with at most 2 %... | HIGH | FUNCTIONAL |
+
+### Docker `DOCKER`
+
+| Id | Title | Description | Importance | Tests |
+|----|-------|-------------|------------|-------|
+| `ACC-DOCKER-31-COMPOSE` | compose starts the same service | docker compose --env-file .env up -d from service/ starts the same service | HIGH | FUNCTIONAL |
+| `ACC-DOCKER-35-CONFIG` | Every runtime setting is an ENV default | the image accepts every runtime setting as an environment variable and declares each... | HIGH | FUNCTIONAL, MANUAL |
+| `ACC-DOCKER-36-KEEPALIVE` | Keep-alive configurable in the image | docker run -e IDLE_UNLOAD_SECONDS=<n> unloads the model after n seconds without a... | HIGH | FUNCTIONAL |
+
+### Registry `IMAGE`
+
+| Id | Title | Description | Importance | Tests |
+|----|-------|-------------|------------|-------|
+| `ACC-IMAGE-37-PUSH` | docker-push pushes both tags | make -f s2pro.mk docker-push pushes IMAGE:VERSION and IMAGE:latest to... | HIGH | MANUAL |
+| `ACC-IMAGE-38-PULL` | Pull-back serves an MP3 | a docker pull of the pushed tag, run back, serves an MP3 | HIGH | FUNCTIONAL |
+| `ACC-IMAGE-39-ENGINE-IMAGE` | Engine-layer image awaits the... | the image at :0.1.0 is built and tested locally with the engine layer; no push is... | HIGH | MANUAL |
+
+35 closed not listed - pass `--status all`, or `--status closed` / `rejected`
+
+# 🐞  DEFECTS - docs/defects-leftenant-voice.md
+
+1 open / 3 closed / 0 rejected across 3 categories
+
+## 📊  SUMMARY
+
+| Category | Open | Fixed | Rejected | Total |
+|---|--:|--:|--:|--:|
+| Output `OUTPUT` | 0 | 2 | 0 | 2 |
+| Docker `DOCKER` | 0 | 1 | 0 | 1 |
+| Service `SERVE` | 1 | 0 | 0 | 1 |
+| **Total** | 1 | 3 | 0 | 4 |
+
+**Open by severity**
+
+| Category | CRITICAL | MAJOR | MEDIUM | MINOR | Open |
+|---|--:|--:|--:|--:|--:|
+| Output `OUTPUT` | 0 | 0 | 0 | 0 | 0 |
+| Docker `DOCKER` | 0 | 0 | 0 | 0 | 0 |
+| Service `SERVE` | 0 | 0 | 1 | 0 | 1 |
+| **Total** | 0 | 0 | 1 | 0 | 1 |
+
+## 📁  CATEGORIES
+
+| Code | Category | Description |
+|------|----------|-------------|
+| `OUTPUT` | Output | MP3 files and levels: every render an MP3, no decode above full... |
+| `DOCKER` | Docker | The image, its compose stack and the make targets around them |
+| `SERVE` | Service | The HTTP API and the S2 Pro renderer that feeds it |
+
+## 📌  ITEMS
+
+### Service `SERVE`
+
+| Id | Title | Description | Severity | Tests |
+|----|-------|-------------|----------|-------|
+| `DEF-SERVE-4-HISS` | Loudness match raises background hiss | per-sentence gain to the text median raises the background hiss of a quiet sentence... | MEDIUM | MANUAL |
+
+3 closed not listed - pass `--status all`, or `--status closed` / `rejected`

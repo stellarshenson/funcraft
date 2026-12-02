@@ -109,7 +109,7 @@ An engine is a model that implements the five calls in `service/engine.py`: `loa
 | Engine | Model | Runs | Notes |
 |---|---|---|---|
 | `s2pro` | Fish Audio S2 Pro, revision `1de9996` | in the service's interpreter (`.venv-fish`) | the default; non-commercial licence |
-| `auk-flash` | Tencent AuK-Flash, revision `575b92f` | child process in `.venv-auk` (Python 3.10) over `wip/tts-trial/auk/speak_auk.py` | `make -f auk.mk install`; not in the Docker image |
+| `auk-flash` | Tencent AuK-Flash, revision `575b92f` | child process in `.venv-auk` (Python 3.10) over `resources/tools/auk/speak_auk.py` | `make -f auk.mk install`; not in the Docker image |
 
 - AuK-Flash licence: the AuK weights are MIT; its text encoder, Qwen2.5-Omni-3B, is non-commercial
 - The `auk-flash` engine appears only where `.venv-auk/bin/python` exists; its environment and weights live on the host, and in the Docker image neither is present, so that name is unknown there and the 404 lists the installed engines

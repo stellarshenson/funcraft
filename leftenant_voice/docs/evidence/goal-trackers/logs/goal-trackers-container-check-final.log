@@ -1,0 +1,6 @@
+early /health after 11 s: {"status":"ok","loaded":false,"engine":null,"busy":false,"seconds_until_unload":null}
+loaded after 266 s: {"status":"ok","loaded":true,"engine":"s2pro","busy":false,"seconds_until_unload":345}
+s2pro 200 audio/mpeg 44413 bytes in 26.841823 s
+{"detail":"unknown engine 'auk-flash'; available: ['s2pro']"}
+auk-flash 404
+container health: healthy

@@ -1,0 +1,23 @@
+{
+ "status": "ok",
+ "checkpoint": "Step 1 done. docs/acc-crit-leftenant-voice.md holds 43 criteria in 7 categories: 26 closed on recorded evidence, 17 open for steps 2 and 3. docs/defects-leftenant-voice.md holds the 4 known defects, all open, each with a repro command, a severity and a root-cause. pm-tools check docs --strict reports 0 errors, 0 warnings; the pm-tools report is in criteria.txt.",
+ "summary": "The brief's category codes SERVICE (7 letters) and REGISTRY (8) exceed pm-tools' six-letter ceiling, so the trackers use SERVE and IMAGE; a category note names each substitution. Closed from the engine step and the service workflow: all 10 ENGINE criteria, all 5 RENDER criteria, SERVE 16-20 and 22, DOCKER 29, 30, 32, 33 and 34. Open: SERVE 21 SERIAL, 23 IDLE, 24 NO-UNLOAD, 25 WER; OUTPUT 26 MP3-ONLY, 27 PEAK, 28 SERVICE-FILE; DOCKER 31 COMPOSE, 35 CONFIG, 36 KEEPALIVE; IMAGE 37 PUSH, 38 PULL, 39 ENGINE-IMAGE; TESTS 40 UNIT, 41 FUNCTIONAL, 42 CAN-FAIL, 43 LEFTOVER. Defects: DEF-OUTPUT-1-PEAK reproduced here with soundfile peaks 1.0268, 1.0103, 1.0104; DEF-DOCKER-2-MP3-STEP reproduced by make -n on auk.mk; DEF-OUTPUT-3-FISH-MP3 confirmed by the out/fish mtimes (MP3s 14:44, JSONs earlier, so make mp3 converted them); DEF-SERVE-4-HISS is open for the owner's decision with the proposed fix in the body and the log, and was not fixed. Two gaps for the fixes stage: service/Dockerfile declares no ENV default for IDLE_UNLOAD_SECONDS or MAX_TEXT_CHARS, which blocks DOCKER-35-CONFIG; and the registry state is contradictory - the brief says the 0.1.0 push is done, while tmp/workflows/s2pro-service/verify-r1.json records that the GitLab project and the push were not made, and the registry answers 401 without auth. No push was made and none should be made without the owner.",
+ "artifacts": [
+  "/home/lab/workspace/private/funcraft/leftenant_voice/docs/acc-crit-leftenant-voice.md",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/docs/defects-leftenant-voice.md",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/criteria.txt",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/write_trackers.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/unit.log",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/engines.json",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/engine-run/result.json",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/wip/s2pro-service/verify/r1-measure.json",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/wip/s2pro-service/verify/r1-native_test.json",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/wip/s2pro-service/verify/r1-container_test.json",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/tts-trial/verify.json",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/references/fish-audio-s2-pro.md",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/service/README.md",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/service/Dockerfile",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/auk.mk"
+ ],
+ "error": ""
+}

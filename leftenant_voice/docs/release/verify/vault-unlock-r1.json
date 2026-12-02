@@ -1,0 +1,1 @@
+{"ok": false, "command": "vault unlock", "error": "the vault is locked - nobody answered within 60s - run `jupyterlab-passkey vault unlock`", "code": "locked"}

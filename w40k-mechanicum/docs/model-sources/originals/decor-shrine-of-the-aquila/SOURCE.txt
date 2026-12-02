@@ -1,0 +1,9 @@
+Title: Shrine of the Aquila
+Page URL: https://www.thingiverse.com/thing:2252947
+Author: BiancaW (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "shrine_of_the_aquila.stl" (5,857,850 bytes); "shrine_eagle_wall.stl" (1,182,932 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login (browser download)
+Attribution text: "Shrine of the Aquila" by BiancaW (https://www.thingiverse.com/thing:2252947), licensed under CC BY 4.0
+Notes: Fan-made Games Workshop terrain (Imperial aquila shrine wall). shrine_of_the_aquila.stl: L-shaped gothic wall section with pointed windows and an aquila eagle over a niche, faces -Y, 36,616 triangles (CAD-style, low). shrine_eagle_wall.stl: single wall panel with the eagle, 7,396 triangles. The damaged and complete wall variants on the page were not downloaded. Untextured STL.

@@ -1,0 +1,9 @@
+Title: Purity Seal: Parchment
+Page URL: https://www.printables.com/model/1623332-purity-seal-parchment
+Author: Katfish Heavy Industries (Printables user)
+Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "purity-seal-seal.stl" (89,996 bytes); "purity-seal-parchment.stl" (87,345 bytes); "skull_seals.stl" (3,937,484 bytes); "sisterss_seals.stl" (8,336,484 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: "Purity Seal: Parchment" by Katfish Heavy Industries (https://www.printables.com/model/1623332-purity-seal-parchment), licensed under CC BY-SA 4.0
+Notes: Remix of "Purity Seal - WH40K" by Thebrakshow (Printables 552218, CC BY-SA); skull_seals.stl and sisterss_seals.stl carry the same names and sizes as the files of that model. Fan-made Games Workshop icon. purity-seal-seal.stl plus purity-seal-parchment.stl: a plain seal with one parchment strip, 642 triangles (very low). skull_seals.stl: three skull wax seals lying flat, 78,745 triangles. sisterss_seals.stl was downloaded but not previewed. Untextured STL.

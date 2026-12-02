@@ -1,0 +1,19 @@
+
+WARNING! Your credentials are stored unencrypted in '/tmp/tmp.Qd8zZpwbp1/config.json'.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/go/credential-store/
+
+Login Succeeded
+--- pull 0.2.0 ---
+0.2.0: Pulling from konrad.jelen/leftenant-voice-tts
+Digest: sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557
+Status: Image is up to date for registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:0.2.0
+registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:0.2.0
+sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557 ["registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts@sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557"]
+--- pull latest ---
+latest: Pulling from konrad.jelen/leftenant-voice-tts
+Digest: sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557
+Status: Image is up to date for registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:latest
+registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:latest
+sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557 ["registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts@sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557"]
+Removing login credentials for registry.nas.stellars-tech.eu:8443

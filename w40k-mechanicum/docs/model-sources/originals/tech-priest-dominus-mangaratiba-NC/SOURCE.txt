@@ -1,0 +1,9 @@
+Title: dominus
+Page URL: https://www.thingiverse.com/thing:3794210
+Author: Mangaratiba (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "DOMINUS_FIX_fix.stl" (71,389,084 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login (browser download)
+Attribution text: "dominus" by Mangaratiba (https://www.thingiverse.com/thing:3794210), licensed under CC BY 4.0
+Notes: LICENCE WARNING: labelled CC BY 4.0, but the page lists it as a remix of "Martian Magos with Mammaries" (thing:3758493, which itself includes CC BY-NC and CC BY-NC-SA parts) and "2B-Copy Figurine v0.2E" by fASE-2 (thing:2435716, page not available, licence not verifiable). Treat the effective licence as non-commercial. Fan-made model of Games Workshop IP (Tech-Priest Dominus). Pose: standing female tech-priest, hooded, skull-mask face, her left arm raised high with open palm, right arm down; mechadendrites; stands on a pile of cables and tools (about 15-20 % of the height). Faces -Y as downloaded. 1,427,702 triangles. The AXE.stl and VOLKATE.stl weapon files on the page were not downloaded. Untextured STL.

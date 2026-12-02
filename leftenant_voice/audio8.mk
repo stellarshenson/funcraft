@@ -1,6 +1,6 @@
 # Audio8-TTS-Realistic-Air (Edge0, 0.6B) for the tts-trial. Usage:
 #   make -f audio8.mk install
-#   tmp/workflows/gpu2-queue.sh .venv-audio8/bin/python wip/tts-trial/audio8-air/speak_audio8.py --smoke|--status
+#   src/queues/gpu2-queue.sh .venv-audio8/bin/python resources/tools/audio8/speak_audio8.py --smoke|--status
 AVENV  := .venv-audio8
 APY    := $(AVENV)/bin/python
 AMODEL := Edge0/Audio8-TTS-Realistic-Air

@@ -1,0 +1,9 @@
+Title: Space cult Body guard praying/kneeling pose
+Page URL: https://www.thingiverse.com/thing:3412279
+Author: Bootlegfiledealer (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "LOCUS_PRAYING.stl" (39,649,157 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Space cult Body guard praying/kneeling pose" by Bootlegfiledealer (https://www.thingiverse.com/thing:3412279), licensed under CC BY 4.0
+Notes: Fan-made model of Games Workshop IP (Genestealer Cults "Locus" bodyguard; file name LOCUS_PRAYING), made with Desktop Hero 3. Pose: kneeling, hooded, both hands gripping an upright staff with a cult icon in front of the body, head slightly bowed, armoured shoulders, a clawed tail behind; round base (about 8 % of the height). Faces -Y. 133,084 triangles; some surfaces are faceted. Model units are small (about 6.8 tall). Untextured STL.

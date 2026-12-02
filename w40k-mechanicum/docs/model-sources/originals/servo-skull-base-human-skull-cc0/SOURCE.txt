@@ -1,0 +1,9 @@
+Title: Human skull, anatomically correct
+Page URL: https://www.printables.com/model/2770-human-skull-anatomically-correct
+Author: Peter from Belgium (Printables user)
+Licence: Creative Commons - Public Domain (as labelled on Printables; Printables maps this label to CC0 1.0)
+Licence link: https://creativecommons.org/publicdomain/zero/1.0/
+Date downloaded: 2026-09-30
+Downloaded files: skull_w_jaw.stl (anonymous download link from Printables, 17,872,484 bytes)
+Attribution text: None required (CC0). Courtesy credit: "Human skull, anatomically correct" by Peter from Belgium on Printables.
+Notes: Plain human skull with jaw, 353k tris. Downloaded as a licence-clean base for building a servo-skull in Blender (add lens, antenna, cables), because no licence-clean, login-free servo-skull model was found. Untextured STL.

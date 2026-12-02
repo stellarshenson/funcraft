@@ -1,0 +1,14 @@
+{
+ "status": "ok",
+ "checkpoint": "all outputs written and measured",
+ "summary": "Cause: each paragraph was one request (fish-speech splits only at speaker tags), and long requests drift 3-8 dB down. Fix: one request per sentence, 0.4 s joins, gain per sentence to the median. Worst paragraph range 9.3 dB to 0.4 dB, file range 12.0 to 0.5 dB, WER 0.004, own centroid 0.779 (was 0.654). Accent: 11 tag variants scored with Jzuluaga/accent-id-commonaccent_ecapa; every tag lifts the Scotland score from 0.10 to 0.15 but none is classed Scotland (margin -0.47 vs -0.53 plain; real Scottish sample +0.33; Capaldi reference -0.42). Delivered 3 variants for judgement by ear.",
+ "artifacts": [
+  "out/trial/status-grimaldus-s2pro-fixed.mp3",
+  "out/trial/status-grimaldus-s2pro-scottish-1.mp3",
+  "out/trial/status-grimaldus-s2pro-scottish-2.mp3",
+  "out/trial/status-grimaldus-s2pro-scottish-3.mp3",
+  "tmp/workflows/s2pro-fade/s2pro-fade.md",
+  "wip/preview/s2pro-fade/"
+ ],
+ "error": ""
+}

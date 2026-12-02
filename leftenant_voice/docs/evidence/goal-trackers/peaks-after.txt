@@ -1,0 +1,43 @@
+# Step 3, after the -1 dBFS headroom fix: every MP3 under out/, decoded peak and duration
+0.9962   100.33s out/trial/status-grimaldus-f5.mp3
+0.9952    99.71s out/trial/status-grimaldus-s2pro-scottish-2.mp3
+0.9929   122.59s out/fish/inspiring-speech-sheen-fish.mp3
+0.9916    89.30s out/status-grimaldus-ming-slowref_tts.mp3
+0.9897    90.00s out/status-grimaldus-ming-slowref_tts-fixed.mp3
+0.9885    89.68s out/trial/status-grimaldus-higgs3.mp3
+0.9800   109.56s out/status-grimaldus-ming.mp3
+0.9800   109.56s out/status-grimaldus-ming-slow.mp3
+0.9796    74.30s out/inspiring-speech-dijkstra.mp3
+0.9725    93.20s out/status-grimaldus-ming-slowref_basic.mp3
+0.9535   110.00s out/fish/inspiring-speech-vesemir-fish.mp3
+0.9336    77.40s out/inspiring-speech-vesemir.mp3
+0.9327   114.74s out/fish/inspiring-speech-grimaldus-fish.mp3
+0.9245    94.06s out/trial/status-grimaldus-audio8-air.mp3
+0.9228    97.32s out/trial/status-grimaldus-auk.mp3
+0.9156   100.33s out/trial/status-grimaldus-define-scottish.mp3
+0.9119   103.55s out/fish/inspiring-speech-dijkstra-fish.mp3
+0.9108   113.29s out/fish/status-grimaldus-fish.mp3
+0.9028   114.74s out/fish/inspiring-speech-grimaldus-fish-write-render.mp3
+0.8977    97.32s out/trial/status-grimaldus-auk-flash.mp3
+0.8969   100.27s out/trial/status-grimaldus-s2pro-scottish-1.mp3
+0.8863    81.90s out/inspiring-speech-grimaldus.mp3
+0.8495    94.15s out/trial/status-grimaldus-s2pro-scottish.mp3
+0.8119    83.20s out/status-grimaldus-ming-speedslow.mp3
+0.7966   101.29s out/trial/status-grimaldus-s2pro-scottish-3.mp3
+0.7849    92.50s out/status-grimaldus-ming-plain.mp3
+0.7748   113.29s out/status-grimaldus-ming-stretch.mp3
+0.7629   102.00s out/status-grimaldus-ming-basicslow.mp3
+0.7618   108.60s out/status-grimaldus-ming-pauses.mp3
+0.7604    90.07s out/trial/status-grimaldus-s2pro.mp3
+0.7535    95.62s out/trial/status-grimaldus-s2pro-fixed.mp3
+0.4803   103.78s out/fish/inspiring-speech-doctor-fish.mp3
+0.3958   119.48s out/fish/inspiring-speech-kingdurin-fish.mp3
+0.2889    76.60s out/inspiring-speech-kingdurin.mp3
+0.2661    78.90s out/inspiring-speech-setrakian.mp3
+mp3 count 35 max peak 0.9962 above 1.0 0
+
+# check artifacts
+0.8938     2.00s tmp/workflows/goal-trackers/mp3check/write-render-check.mp3
+0.9228    97.32s tmp/workflows/goal-trackers/mp3check/status-grimaldus-auk.mp3
+0.6748     3.62s tmp/workflows/goal-trackers/functional-native.mp3
+0.6748     3.62s tmp/workflows/goal-trackers/functional-container.mp3

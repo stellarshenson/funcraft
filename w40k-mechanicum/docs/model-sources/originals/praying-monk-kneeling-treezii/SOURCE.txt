@@ -1,0 +1,9 @@
+Title: the praying monk
+Page URL: https://www.printables.com/model/1332673-the-praying-monk
+Author: TreeZii (Printables user)
+Licence: Creative Commons - Public Domain (as labelled on Printables; the Printables API abbreviation is CC0)
+Licence link: https://creativecommons.org/publicdomain/zero/1.0/
+Date downloaded: 2026-09-30
+Downloaded files: "praying-monk.obj" (39,974,644 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: None required (CC0). Courtesy credit: "the praying monk" by TreeZii on Printables.
+Notes: Generic Asian-style monk (not GW). Pose: kneeling (sitting on the heels), hands pressed together in front of the chest, head bowed, shaved head, wide robe spreading on the ground, no base. The OBJ is Z-up: Blender's default OBJ import (Y-up) lays the figure on its back with the head toward -Y; importing with up_axis=Z, forward_axis=Y keeps the file coordinates and gives an upright figure facing +X. 499,996 triangles. Untextured OBJ.

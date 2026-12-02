@@ -1,0 +1,8 @@
+{
+ "states": [
+  "loading",
+  "ready"
+ ],
+ "seconds": 400,
+ "load_seconds": 391
+}

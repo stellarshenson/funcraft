@@ -1,0 +1,5 @@
+{"Test":["CMD-SHELL","curl -fsS http://localhost:8000/health || exit 1"],"Interval":30000000000,"Timeout":5000000000,"StartPeriod":300000000000,"Retries":3}
+0s starting
+5s starting
+10s starting
+15s healthy

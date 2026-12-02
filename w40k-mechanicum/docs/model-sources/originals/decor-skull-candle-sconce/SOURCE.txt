@@ -1,0 +1,9 @@
+Title: Skull Candle Wall Sconce
+Page URL: https://www.thingiverse.com/thing:3417972
+Author: Rumple (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "CandleSkull.stl" (6,506,334 bytes); "CandleMount.stl" (109,184 bytes); "Candle.stl" (603,484 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Skull Candle Wall Sconce" by Rumple (https://www.thingiverse.com/thing:3417972), licensed under CC BY 4.0
+Notes: Not GW. Wall sconce: oval wall plate, a skull holding a candle stub. Parts are laid out for printing: the wall plate lies flat (Z up) with the skull and candle standing on it; rotate for wall mounting. 144,367 triangles for the three files together. Untextured STL.

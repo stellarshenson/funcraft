@@ -1,0 +1,230 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+INFO:     127.0.0.1:44156 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44164 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44166 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44172 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44182 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44188 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50822 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50838 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50848 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50858 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50526 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50544 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50552 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47346 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47352 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47362 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47372 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47380 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58042 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58050 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58064 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58078 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58084 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41302 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41314 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41320 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41350 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59916 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59928 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59932 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59940 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59954 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59956 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35146 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35162 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35176 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35178 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38216 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38226 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38244 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38256 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50636 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50646 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50654 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50664 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50668 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50674 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48712 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48714 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48722 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59178 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59194 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59214 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59218 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32814 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32820 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32834 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32846 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32852 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32862 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54998 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55000 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55008 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55020 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59480 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59492 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59500 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59510 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59522 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56928 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56932 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56940 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56950 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56956 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39430 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39446 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39448 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39458 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39468 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40152 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40154 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40168 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40194 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40206 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50810 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50824 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50826 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50830 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50840 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52348 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52352 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52368 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55860 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55872 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55878 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55900 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39456 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39460 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39464 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39478 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39490 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36908 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36910 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36924 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36940 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36942 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42470 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42476 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42494 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42504 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47786 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47788 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47796 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47808 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47816 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47822 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56674 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56690 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56704 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34516 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34522 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34524 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34544 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34556 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42426 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42428 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42430 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42436 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42438 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55404 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55406 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55420 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55428 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55438 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44210 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44216 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44228 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44242 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44254 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50798 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50814 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50828 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50836 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37150 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37152 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37168 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37176 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37190 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51182 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51190 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51214 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45138 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45154 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45162 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45166 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45168 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45178 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42996 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43002 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43004 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43008 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43010 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49798 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49808 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49834 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49846 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50046 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50048 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50058 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50068 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36508 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36516 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36530 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49380 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49396 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49418 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49420 - "GET /health HTTP/1.1" 200 OK
+engine s2pro loaded in 391 s
+INFO:     127.0.0.1:60164 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60168 - "POST /login HTTP/1.1" 200 OK
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+[transformers] You are using a model of type `fish_qwen3_omni` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+2026-11-17 14:46:24.210 | INFO     | fish_speech.models.text2semantic.llama:from_pretrained:452 - Injected Semantic IDs into Config: 151678-155773
+2026-11-17 14:46:24.214 | INFO     | fish_speech.models.text2semantic.llama:from_pretrained:468 - Loading model from /data/huggingface/hub/models--fishaudio--s2-pro/snapshots/1de9996b6be38b745688de084d87a5633f714e4e, config: DualARModelArgs(model_type='dual_ar', vocab_size=155776, n_layer=36, n_head=32, dim=2560, intermediate_size=9728, n_local_heads=8, head_dim=128, rope_base=1000000, norm_eps=1e-06, max_seq_len=32768, dropout=0.0, tie_word_embeddings=True, attention_qkv_bias=False, attention_o_bias=False, attention_qk_norm=True, codebook_size=4096, num_codebooks=10, semantic_begin_id=151678, semantic_end_id=155773, initializer_range=0.01976423537605237, is_reward_model=False, scale_codebook_embeddings=True, audio_embed_dim=2560, n_fast_layer=4, fast_dim=2560, fast_n_head=32, fast_n_local_heads=8, fast_head_dim=128, fast_intermediate_size=9728, fast_attention_qkv_bias=False, fast_attention_qk_norm=False, fast_attention_o_bias=False, norm_fastlayer_input=True)
+2026-11-17 14:52:16.308 | INFO     | fish_speech.models.text2semantic.llama:from_pretrained:483 - Loading sharded safetensors weights
+2026-11-17 14:52:20.924 | INFO     | fish_speech.models.text2semantic.llama:from_pretrained:519 - Model weights loaded - Status: <All keys matched successfully>
+2026-11-17 14:52:37.415 | INFO     | fish_speech.models.text2semantic.inference:init_model:469 - Restored model from checkpoint
+2026-11-17 14:52:37.416 | INFO     | fish_speech.models.text2semantic.inference:init_model:474 - Using DualARTransformer
+/opt/venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:32: SyntaxWarning: invalid escape sequence '\_'
+  """
+/opt/venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:1012: SyntaxWarning: invalid escape sequence '\_'
+  """Wrapper around scipy.signal.get_window so one can also get the
+/opt/venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:1092: SyntaxWarning: invalid escape sequence '\_'
+  """Compute how the STFT should be padded, based on match\_stride.
+/opt/venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:1131: SyntaxWarning: invalid escape sequence '\_'
+  """Computes the short-time Fourier transform of the audio data,
+/opt/venv/lib/python3.12/site-packages/audiotools/core/audio_signal.py:1222: SyntaxWarning: invalid escape sequence '\_'
+  """Computes inverse STFT and sets it to audio\_data.
+/opt/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:144: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+2026-11-17 14:52:54.358 | INFO     | fish_speech.models.text2semantic.inference:load_codec_model:557 - Loaded codec /data/huggingface/hub/models--fishaudio--s2-pro/snapshots/1de9996b6be38b745688de084d87a5633f714e4e/codec.pth on cuda:0 (torch.bfloat16)

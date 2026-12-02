@@ -1,0 +1,9 @@
+make -f s2pro.mk test-functional
+make[1]: Entering directory '/home/lab/workspace/private/funcraft/leftenant_voice'
+PYTHONPATH=service:src/fish:src tmp/workflows/gpu-queue.sh 20000 .venv-fish/bin/python -m pytest \
+  tests/functional/test_native.py tests/functional/test_container.py tests/functional/test_leftover.py -q -x
+21:10:36 gpu-queue: need 20000 MiB for .venv-fish/bin/python -m pytest tests/functional/test_native.py tests/functional/test_container.py tests/functional/test_leftover.py -q -x
+21:10:36 gpu-queue: GPU 0, start .venv-fish/bin/python -m pytest tests/functional/test_native.py tests/functional/test_container.py tests/functional/test_leftover.py -q -x
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                                                                                       [100%][0m
+[32m[32m[1m14 passed[0m[32m in 942.89s (0:15:42)[0m[0m
+make[1]: Leaving directory '/home/lab/workspace/private/funcraft/leftenant_voice'

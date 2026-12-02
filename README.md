@@ -52,25 +52,30 @@ Every subproject uses the same folders, and work moves through them in one direc
 ├─ README.md             what the project is and how to run it
 ├─ DESIGN.md             how the scenes are built
 ├─ Makefile              the build targets
-├─ src/                  every script: generate, build, render, assemble
+├─ docs/                 design documents and trackers
+├─ references/           reference briefs and sources
+├─ resources/            inputs: assets/, models/, voices/ (leftenant_voice only)
+│  ├─ assets/            received media and chosen textures: pictures, fonts, music, voice recordings
+│  ├─ models/            received 3D models; where downloads were removed, their SOURCE.txt is kept in docs/model-sources/
+│  └─ voices/            cloned reference voices (leftenant_voice only)
+├─ src/                  generators and scripts: generate, build, render, assemble
 │  ├─ <area>/            scripts of one area, named after the matching wip/ folder
 │  └─ queues/            shell scripts that run a batch of renders in sequence
-├─ resources/
-│  ├─ assets/            received media and chosen textures: pictures, fonts, music, voice recordings
-│  └─ models/            received 3D models; originals/ keeps the files exactly as received
-├─ wip/                  work in progress: drafts, frames, simulations, previews, logs, saved Blender scenes
-├─ out/                  finished GIFs, AVIFs and pages, numbered in the order they were made
-├─ tmp/workflows/        workflow scripts and their checkpoints
+├─ tests/                unit and functional tests (leftenant_voice only)
+├─ wip/                  intermediate files, not deliverables: drafts, frames, simulations, previews, saved Blender scenes
+├─ out/                  finished deliverables: GIFs, AVIFs, pages, audio
+├─ logs/                 run logs
+├─ tmp/                  scratch and checkpoints; tmp/workflows/ holds workflow scripts
 └─ .venv-*               Python environments of the project
 ```
 
 | Project | Adds | Leaves out |
 |---|---|---|
-| `mech-design/` | `PROCESSION.md` for the walking procession; `src/procession/`; `resources/models/rigged/` with the rigged Blender files; `graphify-out/` with the code graph written by `graphify update` | `tmp/`, `.venv-*` |
-| `w40k-mechanicum/` | `calendar/` with the 366 entries; `docs/` with the defects register; `SERMON.md`, `design-sermons-html.md`, `rewards.md`, `badges.md`; `references/` with the calendar brief and plan; `resources/assets/reference/` with target pictures; `src/` areas `calendar/`, `calendar-logic/`, `calendar-review/`, `muster/`, `sermon/`, `warhound/`; `.venv-moge` | - |
-| `leftenant_voice/` | `texts/` with the text to speak; `references/` with model notes; `resources/voices/` with the cloned voices; `.venv-ming`, `.venv-tools` | `DESIGN.md` |
+| `mech-design/` | `PROCESSION.md` for the walking procession; `src/procession/`; `resources/models/rigged/` with the rigged Blender files; `graphify-out/` with the code graph written by `graphify update` | `.venv-*` |
+| `w40k-mechanicum/` | `calendar/` with the 366 entries; `docs/` defects register; `SERMON.md`, `design-sermons-html.md`, `rewards.md`, `badges.md`; `references/` calendar brief and plan; `resources/assets/reference/` with target pictures; `src/` areas `calendar/`, `calendar-logic/`, `calendar-review/`, `muster/`, `sermon/`, `warhound/`; `.venv-moge` | - |
+| `leftenant_voice/` | `texts/` with the text to speak; `references/` model notes; `resources/voices/` with the cloned voices; `.venv-ming`, `.venv-tools` | `DESIGN.md` |
 
-Git tracks `src/`, the Makefiles, the Markdown documents, `calendar/`, `docs/`, `texts/`, `.claude/`, and the text and Markdown files in `references/`. The folders `resources/`, `wip/`, `out/`, `tmp/` and `.venv-*` stay on the workstation, as does every sound file, because together they hold several gigabytes of meshes, images and frames.
+Git tracks `src/`, the Makefiles, the Markdown documents, `calendar/`, `docs/`, `texts/`, `.claude/`, and the text and Markdown files in `references/`. The folders `resources/`, `wip/`, `out/`, `logs/`, `tmp/` and `.venv-*` stay on the workstation, as does every sound file, because together they hold several gigabytes of meshes, images and frames.
 
 ## Running a project
 

@@ -1,0 +1,27 @@
+make -f s2pro.mk test
+make[1]: Entering directory '/home/lab/workspace/private/funcraft/leftenant_voice'
+PYTHONPATH=service:src/fish:src .venv-fish/bin/python -m pytest tests/unit -q
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31m                                                                                                        [100%][0m
+================================================================= FAILURES =================================================================
+[31m[1m_______________________________________________ test_split_sentences_breaks_at_sentence_ends _______________________________________________[0m
+
+    [0m[94mdef[39;49;00m[90m [39;49;00m[92mtest_split_sentences_breaks_at_sentence_ends[39;49;00m():[90m[39;49;00m
+>       [94massert[39;49;00m split_sentences([33m"[39;49;00m[33mOne. Two! Three?[39;49;00m[33m"[39;49;00m) == [[33m"[39;49;00m[33mOne.[39;49;00m[33m"[39;49;00m, [33m"[39;49;00m[33mTwo![39;49;00m[33m"[39;49;00m, [33m"[39;49;00m[33mThree?[39;49;00m[33m"[39;49;00m, [33m"[39;49;00m[33mdeliberately wrong[39;49;00m[33m"[39;49;00m][90m[39;49;00m
+[1m[31mE       AssertionError: assert ['One.', 'Two!', 'Three?'] == ['One.', 'Two...rately wrong'][0m
+[1m[31mE         [0m
+[1m[31mE         Right contains one more item: [0m[33m'[39;49;00m[33mdeliberately wrong[39;49;00m[33m'[39;49;00m[90m[39;49;00m[0m
+[1m[31mE         Use -v to get more diff[0m
+
+[1m[31mtests/unit/test_text_split.py[0m:9: AssertionError
+[33m============================================================= warnings summary =============================================================[0m
+.venv-fish/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /home/lab/workspace/private/funcraft/leftenant_voice/.venv-fish/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[36m[1m========================================================= short test summary info ==========================================================[0m
+[31mFAILED[0m tests/unit/test_text_split.py::[1mtest_split_sentences_breaks_at_sentence_ends[0m - AssertionError: assert ['One.', 'Two!', 'Three?'] == ['One.', 'Two...rately wrong']
+[31m[31m[1m1 failed[0m, [32m28 passed[0m, [33m1 warning[0m[31m in 19.10s[0m[0m
+make[1]: *** [s2pro.mk:49: test] Error 1
+make[1]: Leaving directory '/home/lab/workspace/private/funcraft/leftenant_voice'
+make: *** [Makefile:74: test] Error 2

@@ -1,7 +1,7 @@
 """Child process of the auk-flash engine: load AuK-Flash once, then speak each JSON request.
 
 Runs in `.venv-auk` (Python 3.10), so AuK and its Qwen text encoder never enter the service's interpreter.
-`engine_auk.py` starts it. The method is the trial's (`wip/tts-trial/auk/speak_auk.py`): runs of whole
+`engine_auk.py` starts it. The method is the trial's (`resources/tools/auk/speak_auk.py`): runs of whole
 sentences under the model's LIMIT_SECONDS, 0.4 s pauses between runs, the peak held at 0.98, seed 42.
 
 Protocol, one JSON object per line:
@@ -33,7 +33,7 @@ def load_trial(path: Path):
     """The trial script's constants and helpers, loaded by path because it is not a package.
 
     Args:
-        path: `wip/tts-trial/auk/speak_auk.py`.
+        path: `resources/tools/auk/speak_auk.py`.
 
     Returns:
         The imported module.

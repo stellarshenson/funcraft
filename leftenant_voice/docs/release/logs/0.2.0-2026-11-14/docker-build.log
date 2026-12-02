@@ -1,0 +1,79 @@
+DOCKER_BUILDKIT=0 docker build -f service/Dockerfile -t registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:0.2.0 .
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon  1.517MB
+Step 1/23 : FROM nvidia/cuda:12.8.1-runtime-ubuntu24.04
+ ---> ebef3c171eee
+Step 2/23 : ENV DEBIAN_FRONTEND=noninteractive VOICES_DIR=/data/voices HF_HOME=/data/huggingface SEED_VOICES_DIR=/app/seed-voices     PYTHONPATH=/app/src/fish:/app/src PYTHONUNBUFFERED=1 CUDA_DEVICE_ORDER=PCI_BUS_ID ENGINE=s2pro
+ ---> Using cache
+ ---> c1fc436802b2
+Step 3/23 : RUN apt-get update && apt-get install -y --no-install-recommends         git ffmpeg libsndfile1 gcc portaudio19-dev python3 python3-dev python3-venv curl ca-certificates     && rm -rf /var/lib/apt/lists/*
+ ---> Using cache
+ ---> 4b383726142c
+Step 4/23 : COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
+ ---> Using cache
+ ---> b2f8a1001ab6
+Step 5/23 : ARG TORCH_INDEX=https://download.pytorch.org/whl/cu128
+ ---> Using cache
+ ---> 0aa077c8e1c9
+Step 6/23 : ARG FISH_REV=0f8a12e8a651062fdee9c33a894bdccd3a8513f1
+ ---> Using cache
+ ---> 10d522405e74
+Step 7/23 : RUN uv venv --python 3.12 /opt/venv
+ ---> Using cache
+ ---> 735f258778d6
+Step 8/23 : ENV PATH=/opt/venv/bin:$PATH VIRTUAL_ENV=/opt/venv
+ ---> Using cache
+ ---> 5907131f57ae
+Step 9/23 : RUN uv pip install torch==2.8.0 torchaudio==2.8.0 --index-url $TORCH_INDEX
+ ---> Using cache
+ ---> e3c98dda84e6
+Step 10/23 : RUN git clone https://github.com/fishaudio/fish-speech /opt/fish-speech     && git -C /opt/fish-speech checkout -q $FISH_REV     && uv pip install --extra-index-url $TORCH_INDEX -e /opt/fish-speech     && uv pip install fastapi uvicorn python-multipart cryptography
+ ---> Using cache
+ ---> 44dd2f709b1c
+Step 11/23 : RUN uv pip install "transformers @ git+https://github.com/huggingface/transformers@826edb70cd5b7b4e5b8b66f396f90b88898fdec1" librosa accelerate
+ ---> Using cache
+ ---> 5da0d47ff154
+Step 12/23 : WORKDIR /app
+ ---> Using cache
+ ---> e03512cf61bc
+Step 13/23 : COPY src/audio_out.py src/speak_text.py src/
+ ---> Using cache
+ ---> 1c72311b5ebe
+Step 14/23 : COPY src/fish/speak_s2pro.py src/fish/
+ ---> Using cache
+ ---> 72f1aa730feb
+Step 15/23 : COPY service/*.py service/
+ ---> Using cache
+ ---> 105c4477f2d0
+Step 16/23 : COPY service/static service/static
+ ---> Using cache
+ ---> 7e8cc75f1e7b
+Step 17/23 : COPY service/voices /app/seed-voices
+ ---> Using cache
+ ---> a597c541e871
+Step 18/23 : RUN mkdir -p /data/voices
+ ---> Using cache
+ ---> 93ebcd62f5a0
+Step 19/23 : ENV IDLE_UNLOAD_SECONDS=3600 MAX_TEXT_CHARS=3000
+ ---> Using cache
+ ---> 323d9e176d11
+Step 20/23 : EXPOSE 8000
+ ---> Using cache
+ ---> 9ac622cdfa6c
+Step 21/23 : HEALTHCHECK --interval=30s --timeout=5s --retries=3 --start-period=300s     CMD curl -fsS http://localhost:8000/health || exit 1
+ ---> Using cache
+ ---> b5aa1be4a8e9
+Step 22/23 : CMD ["uvicorn", "app:app", "--app-dir", "/app/service", "--host", "0.0.0.0", "--port", "8000"]
+ ---> Using cache
+ ---> 51495ba1a3a1
+Step 23/23 : LABEL hub.docker.proxy.owner=konrad-2ejelen
+ ---> Using cache
+ ---> 29bf480f77c5
+Successfully built 29bf480f77c5
+Successfully tagged registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice-tts:0.2.0
+image id sha256:29bf480f77c500533bde3984862b56c544b535b0b45e7a8bf57861f2c061e557
+size 20019619372
+created 2026-11-13T20:41:03.96535919Z

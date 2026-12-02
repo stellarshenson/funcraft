@@ -1,0 +1,25 @@
+ ---> 3b4609d199ee
+Step 13/19 : COPY src/fish/speak_s2pro.py src/fish/
+ ---> ec8446422f16
+Step 14/19 : COPY service/*.py service/
+ ---> 19233dda1122
+Step 15/19 : COPY service/voices voices
+ ---> c4812713ad01
+Step 16/19 : EXPOSE 8000
+ ---> Running in 7274ada37678
+ ---> Removed intermediate container 7274ada37678
+ ---> 6b45d0f58d25
+Step 17/19 : HEALTHCHECK --interval=30s --timeout=5s --retries=3 --start-period=300s     CMD curl -fsS http://localhost:8000/health || exit 1
+ ---> Running in d8263e032618
+ ---> Removed intermediate container d8263e032618
+ ---> cbbaca5820b4
+Step 18/19 : CMD ["uvicorn", "app:app", "--app-dir", "/app/service", "--host", "0.0.0.0", "--port", "8000"]
+ ---> Running in 2b467a0cfc9b
+ ---> Removed intermediate container 2b467a0cfc9b
+ ---> 89397619c8ec
+Step 19/19 : LABEL hub.docker.proxy.owner=konrad-2ejelen
+ ---> Running in d316fcc4aa09
+ ---> Removed intermediate container d316fcc4aa09
+ ---> d9de9bcd531e
+Successfully built d9de9bcd531e
+Successfully tagged registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice/s2pro-tts:0.1.0

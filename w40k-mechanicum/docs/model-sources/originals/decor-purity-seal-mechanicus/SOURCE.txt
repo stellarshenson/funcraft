@@ -1,0 +1,9 @@
+Title: Mechanicus Purity Seal
+Page URL: https://www.printables.com/model/1357782-mechanicus-purity-seal
+Author: Jack Edwards (Printables user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "mechanicus-purity-seal.3mf" (144,076 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: "Mechanicus Purity Seal" by Jack Edwards (https://www.printables.com/model/1357782-mechanicus-purity-seal), licensed under CC BY 4.0
+Notes: Remix of "Mechanicus Purity Seal" by Enzcoastcreations (https://www.thingiverse.com/thing:3479495, CC BY). Fan-made Games Workshop icon (cog-skull wax seal). Flat wax-seal disc lying flat (Z up), no parchment strips. 10,709 triangles. 3MF; Blender 4.5 has no 3MF importer, so the preview used a small script that reads the mesh XML.

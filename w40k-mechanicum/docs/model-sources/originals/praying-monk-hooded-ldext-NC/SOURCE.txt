@@ -1,0 +1,9 @@
+Title: Monk
+Page URL: https://www.thingiverse.com/thing:3732389
+Author: L_dext (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "monk.stl" (3,348,884 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login (browser download)
+Attribution text: "Monk" by L_dext (https://www.thingiverse.com/thing:3732389), licensed under CC BY-NC 4.0
+Notes: Generic 28 mm monk miniature (not GW). Pose: standing, hooded, hands joined in front of the waist inside the sleeves, head level, robe to the ground, no base. Faces -Y. Lumpy low-detail surface; 66,976 triangles. Untextured STL.

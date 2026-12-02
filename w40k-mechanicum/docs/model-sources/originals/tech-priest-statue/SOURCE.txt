@@ -1,0 +1,9 @@
+Title: Tech Priest statue
+Page URL: https://www.thingiverse.com/thing:4786550
+Author: Vertual (Thingiverse user)
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Licence link: https://creativecommons.org/licenses/by/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "Tech Priest statue - 4786550.zip" (Thingiverse "Download all files", built in the browser without login), unzipped to "Tech Priest statue - 4786550/"
+Attribution text: "Tech Priest statue" by Vertual (https://www.thingiverse.com/thing:4786550), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); based on "Priest statue" by Terrain4Print (https://www.thingiverse.com/thing:4152944), licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+Notes: LICENCE WARNING: the page is labelled CC BY 4.0, but the page lists it as a remix of "Priest statue" by Terrain4Print (thing:4152944), which is CC BY-NC-SA 4.0. Treat the effective licence as CC BY-NC-SA 4.0 (non-commercial, share-alike). README also credits an axe from thing:3557704 (page no longer available). Fan-made model of Games Workshop IP (Adeptus Mechanicus tech-priest statue on a pedestal). Untextured STL.

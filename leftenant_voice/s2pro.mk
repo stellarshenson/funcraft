@@ -13,7 +13,7 @@ install:
 
 # Speak a text file in a cloned voice (the winning method, src/fish/speak_s2pro.py), through the GPU queue.
 #   make -f s2pro.mk speak VOICE=grimaldus FILE=texts/x.txt OUT=out/x.mp3 FGPU=2
-# FGPU 2 waits in tmp/workflows/gpu2-queue.sh (one job at a time); another index runs directly on that card.
+# FGPU 2 waits in src/queues/gpu2-queue.sh (one job at a time); another index runs directly on that card.
 VOICE ?= grimaldus
 FGPU  ?= 2
 
@@ -21,7 +21,7 @@ FGPU  ?= 2
 speak:
 	test -n "$(FILE)" -a -n "$(OUT)"
 	mkdir -p logs
-	$(if $(filter 2,$(FGPU)),tmp/workflows/gpu2-queue.sh,env CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=$(FGPU)) \
+	$(if $(filter 2,$(FGPU)),src/queues/gpu2-queue.sh,env CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=$(FGPU)) \
 	  .venv-fish/bin/python src/fish/speak_s2pro.py $(FILE) $(OUT) --voice $(VOICE) 2>&1 | tee logs/speak-s2pro.log
 
 # Service (service/README.md): an HTTP API over the engine registry. The GPU defaults to 0.
@@ -56,7 +56,7 @@ BROWSER_PYTHON ?= python3
 
 test-functional:
 	$(BROWSER_PYTHON) -m pytest tests/functional/test_browser.py -q -x
-	PYTHONPATH=service:src/fish:src tmp/workflows/gpu-queue.sh 20000 .venv-fish/bin/python -m pytest \
+	PYTHONPATH=service:src/fish:src src/queues/gpu-queue.sh 20000 .venv-fish/bin/python -m pytest \
 	  tests/functional/test_native.py tests/functional/test_webapp.py tests/functional/test_container.py \
 	  tests/functional/test_leftover.py -q -x
 

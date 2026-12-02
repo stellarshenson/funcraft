@@ -1,0 +1,9 @@
+Title: Priest statue
+Page URL: https://www.thingiverse.com/thing:4152944
+Author: Terrain4Print (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "statue-old-priest-rough.stl" (5,633,984 bytes); "statue-young-priest-rough.stl" (5,647,784 bytes); "statue-dark-priest-rough.stl" (5,599,184 bytes); "statue-skeleton-priest-rough.stl" (5,660,384 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login; the file was then fetched from the cdn.thingiverse.com URL that the button requested
+Attribution text: "Priest statue" by Terrain4Print (https://www.thingiverse.com/thing:4152944), licensed under CC BY-NC-SA 4.0
+Notes: Generic robed priest statues (not GW). The page says the human faces come from MakeHuman and the skull from a TurboSquid model. Pose: standing, hooded, hands together in front of the chest, head level, robe to the ground, no base. Faces -Y. Four variants differ only in the face (old, young, dark, skeleton), rough stone surface, about 112,000 triangles each. The smooth variants and foundations on the page were not downloaded. Untextured STL.

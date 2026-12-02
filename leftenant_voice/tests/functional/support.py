@@ -33,15 +33,15 @@ PAGE_IDS = ("engine-badge", "asr-badge", "token-form", "token-input", "token-sta
 def _ffmpeg_dir() -> str | None:
     """A folder holding ffmpeg and ffprobe the tests can name directly; None when PATH has both.
 
-    This workstation has no system ffmpeg; the earlier service check built a copy in wip/. A host with
-    ffmpeg on PATH needs nothing.
+    This workstation has no system ffmpeg; the earlier service check built a copy in
+    resources/tools/ffmpeg. A host with ffmpeg on PATH needs nothing.
     """
     if shutil.which("ffmpeg") and shutil.which("ffprobe"):
         return None
-    local = PROJECT / "wip/s2pro-service/verify/bin"
+    local = PROJECT / "resources/tools/ffmpeg/bin"
     if (local / "ffmpeg").is_file() and (local / "ffprobe").is_file():
         return str(local)
-    raise RuntimeError("ffmpeg and ffprobe are not on PATH and wip/s2pro-service/verify/bin has no copy")
+    raise RuntimeError("ffmpeg and ffprobe are not on PATH and resources/tools/ffmpeg/bin has no copy")
 
 
 FFMPEG_DIR = _ffmpeg_dir()

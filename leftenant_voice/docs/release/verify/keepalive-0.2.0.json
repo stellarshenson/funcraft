@@ -1,0 +1,43 @@
+{
+ "image": "registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice/s2pro-tts:0.2.0",
+ "gpu": "0",
+ "volume": "s2pro-hf-cache (warm)",
+ "idle_unload_seconds_env": 10,
+ "states": [
+  "down",
+  "loading",
+  "ready"
+ ],
+ "ready_seconds": 335,
+ "unload_after_ready_seconds": 15,
+ "health_unloaded": {
+  "status": "ok",
+  "loaded": false,
+  "state": "ready",
+  "error": null,
+  "engine": null,
+  "busy": false,
+  "seconds_until_unload": null
+ },
+ "speak": "200 audio/mpeg",
+ "speak_seconds": 312,
+ "bytes": 47649,
+ "ffprobe": {
+  "format_name": "mp3",
+  "duration": "3.944490"
+ },
+ "health_after_reload": {
+  "status": "ok",
+  "loaded": true,
+  "state": "ready",
+  "error": null,
+  "engine": "s2pro",
+  "busy": false,
+  "seconds_until_unload": 9
+ },
+ "log_has_unload": true,
+ "error": "",
+ "copy_rc": 0,
+ "rm_rc": 0,
+ "seconds": 663
+}

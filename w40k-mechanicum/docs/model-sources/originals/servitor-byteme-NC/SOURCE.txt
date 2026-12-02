@@ -1,0 +1,9 @@
+Title: ByteMe Servitors (Happy 500 followers)
+Page URL: https://www.thingiverse.com/thing:3730747
+Author: Landon73-LeesedRenfort (Thingiverse user)
+Licence: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+Licence link: https://creativecommons.org/licenses/by-nc/4.0/
+Date downloaded: 2026-09-30
+Downloaded files: "ByteMe_Servitor_1.stl" (13,878,284 bytes); "ByteMe_Servitor_2.stl" (8,782,584 bytes); "ByteMe_Servitor_3.stl" (24,794,934 bytes); "Servitor_Banner_Pole.stl" (7,378,284 bytes); "Servitor_Eagle_topper.stl" (2,319,084 bytes) - Thingiverse per-file "Download" button clicked in headless Chrome without login (browser download)
+Attribution text: "ByteMe Servitors (Happy 500 followers)" by Landon73-LeesedRenfort (https://www.thingiverse.com/thing:3730747), licensed under CC BY-NC 4.0
+Notes: Fan-made proxies of Games Workshop IP (Sisters of Battle-style servitors). Three stylised female servitors, all walking and facing +Y, no base: 1 and 2 have no forearms (arm stumps), 277,564 and 175,650 triangles; 3 is hunched forward carrying a huge hammer or pillar on the shoulder with chains, head bowed under the load, 495,897 triangles. The banner pole and eagle topper are separate parts laid next to the figure, not assembled. The supported and sliced files on the page were not downloaded. Untextured STL.

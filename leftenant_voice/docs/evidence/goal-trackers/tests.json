@@ -1,0 +1,31 @@
+{
+ "status": "ok",
+ "checkpoint": "Step 2 done. make test: 29 unit tests in 18.36 s, no GPU and no model, exit 0. make test-functional: 11 tests in 430.20 s, exit 0; the native service loaded in 42 s, unloaded after 15 s idle and reloaded in 43 s; the image loaded in 243 s, reported healthy and served an MP3. Both suites were shown failing first: unit-red.log 1 failed of 29, exit 2; functional-red.log 1 failed in 49.12 s, exit 2. After the functional run no uvicorn process, no open port and no s2pro-functional-test container remain. Closed SERVE-21, SERVE-23, SERVE-24 and TESTS-40 to TESTS-43 through pm-tools; the tracker now reports 33 closed, 10 open, check 0 errors and 0 warnings.",
+ "summary": "Unit suite: 29 tests in 18.36 s, no GPU, covering the text splitter, the sentence join and level match, the voice loader, the API with stubbed engines, the error paths, one-synthesis serialization, and the environment settings including IDLE_UNLOAD_SECONDS. Functional suite: 11 tests in 430.20 s against the real service natively and the image, covering the MP3, the error codes, the idle unload and the reload, and leaving nothing behind. Each suite was recorded failing on a deliberate wrong assertion before the green run. Ten criteria remain open for the fixes and review stages: SERVE-25-WER, OUTPUT-26/27/28, DOCKER-31/35/36 and IMAGE-37/38/39. The lab session has no ffmpeg on PATH; the functional suite prepends wip/s2pro-service/verify/bin, the copy the earlier service check built, and a step that runs make mp3 needs the same prefix (PATH=wip/s2pro-service/verify/bin:$PATH).",
+ "artifacts": [
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/conftest.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/stubs.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/test_text_split.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/test_level_join.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/test_voices.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/test_api_errors.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/test_serial.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/test_settings.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/unit/test_engine_selection.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/functional/support.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/functional/test_native.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/functional/test_container.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tests/functional/test_leftover.py",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/Makefile",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/s2pro.mk",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/unit-green.log",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/unit-red.log",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/functional-green.log",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/functional-red.log",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/logs/functional-native-uvicorn.log",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/functional-native.mp3",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/tmp/workflows/goal-trackers/functional-container.mp3",
+  "/home/lab/workspace/private/funcraft/leftenant_voice/docs/acc-crit-leftenant-voice.md"
+ ],
+ "error": ""
+}

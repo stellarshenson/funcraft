@@ -1,0 +1,9 @@
+Title: Weathered Tech-Priest
+Page URL: https://www.printables.com/model/1818748-weathered-tech-priest
+Author: DJKrev (Printables user)
+Licence: Creative Commons - Public Domain (as labelled on Printables; the Printables API abbreviation is CC0)
+Licence link: https://creativecommons.org/publicdomain/zero/1.0/
+Date downloaded: 2026-09-30
+Downloaded files: "weathered-tech-priest-stl.stl" (95,276,634 bytes) - anonymous download link from the Printables GraphQL API (getDownloadLink), no login
+Attribution text: None required (CC0). Courtesy credit: "Weathered Tech-Priest" by DJKrev on Printables.
+Notes: Fan-made model of Games Workshop IP (tagged "warhammer"). Same author as tech-priest-techno-gothic; the model looks AI-generated (image-to-3D). Pose: standing, armoured tech-priest in hood, right hand holds a tall axe-staff, left hand holds a pistol raised; tattered banners; on a rubble base with barrels (about 12 % of the height). Faces -Y. 1,905,531 triangles. The 3MF variant on the page was not downloaded. Untextured STL.

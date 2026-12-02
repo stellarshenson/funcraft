@@ -1,9 +1,10 @@
 # DEFINE (AMAAI-Lab accent add-on for F5-TTS) beside plain F5-TTS. Usage:
 #   make -f define.mk install
-#   tmp/workflows/gpu2-queue.sh make -f define.mk render MODE=plain OUT=out/trial/status-grimaldus-f5.wav
+#   src/queues/gpu2-queue.sh make -f define.mk render MODE=plain OUT=out/trial/status-grimaldus-f5.wav
+# render runs resources/tools/define/render.py; its config.yaml sits beside it and install clones DEFINE into resources/tools/define/code
 DVENV  := .venv-define
 DPY    := $(DVENV)/bin/python
-DWORK  := wip/tts-trial/define
+DWORK  := resources/tools/define
 DCODE  := $(DWORK)/code
 DREPO  := https://github.com/AMAAI-Lab/define
 DCODEREV := eba0e2e4567a97c0a11d1716946a207a6763a7a1
@@ -13,7 +14,7 @@ F5REPO := SWivid/F5-TTS
 F5FILE := F5TTS_v1_Base/model_1250000.safetensors
 DTORCH := https://download.pytorch.org/whl/cu128
 MODE   ?= plain
-TEXT   ?= tmp/workflows/ming-status/status-plain.txt
+TEXT   ?= texts/status-plain.txt
 OUT    ?= $(DWORK)/render-$(MODE).wav
 
 .PHONY: install render
@@ -31,7 +32,7 @@ install:
 	$(DVENV)/bin/hf download charactr/vocos-mel-24khz
 	$(DVENV)/bin/hf download facebook/wav2vec2-xls-r-300m
 
-# MODE plain (stock F5-TTS) or scottish (DEFINE, exemplar doctor.wav); run through tmp/workflows/gpu2-queue.sh
+# MODE plain (stock F5-TTS) or scottish (DEFINE, exemplar doctor.wav); run through src/queues/gpu2-queue.sh
 render:
 	mkdir -p $(dir $(OUT))
 	$(DPY) $(DWORK)/render.py --mode $(MODE) --text-file $(TEXT) --out $(OUT)

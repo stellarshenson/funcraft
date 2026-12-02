@@ -1,0 +1,25 @@
+22:30:53 gpu-queue: need 20000 MiB for .venv-tools/bin/python -I wip/release/verify/verify_compose_020.py
+22:30:53 gpu-queue: GPU 2, start .venv-tools/bin/python -I wip/release/verify/verify_compose_020.py
+{
+ "image": "registry.nas.stellars-tech.eu:8443/konrad.jelen/leftenant-voice/s2pro-tts:0.2.0",
+ "gpu": "2",
+ "volume": "s2pro-hf-cache (warm)",
+ "states": [
+  "down",
+  "loading",
+  "ready"
+ ],
+ "ready_seconds": 338,
+ "speak": "200 audio/mpeg",
+ "bytes": 79781,
+ "ffprobe": {
+  "format_name": "mp3",
+  "duration": "6.896327"
+ },
+ "error": "",
+ "up_rc": 0,
+ "up_stderr": "Container s2pro-tts Creating \n Container s2pro-tts Created \n Container s2pro-tts Starting \n Container s2pro-tts Started",
+ "copy_rc": 0,
+ "down_rc": 0,
+ "seconds": 376
+}
